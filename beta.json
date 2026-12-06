@@ -1,749 +1,85 @@
 [
-  {
-    "version": "1.1.3-beta.13",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.13/ANIMEX-1.1.3-beta.13.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.1.3 beta13：基于 Beta 11 新增软件内播放器引擎选择，按 A 切换，按 + 退出后重新启动，无需 ZL+ZR；异常退出自动恢复稳定播放器；新引擎仅支持完整应用模式和直连，待实机验证。",
-    "sha256": "1eb42722656e34d8c5f5abb5103bb922a0c3bfc720e4ff87d6efc2df6cd3a58c"
-  },
-  {
-    "version": "1.1.3-beta.11",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.11/ANIMEX-1.1.3-beta.11.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.1.3 beta11：新增 libmpv 异常退出保护、OpenGL 启动预检及快进首帧耗时记录；正常启动仍走稳定播放器，完整应用模式按住 ZL+ZR 试用新引擎，异常后正常启动一次可重新启用；实验模式暂仅支持直连，待真机验证。",
-    "sha256": "c409587eb52fbac0c9b83762aa1182a28c1a22392729c7ea51e1243ede83d34b"
-  },
-  {
-    "version": "1.1.3-beta.10",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.10/ANIMEX-1.1.3-beta.10.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.1.3 beta10：保留 Beta 9 稳定播放器及字体修复；完整应用模式启动时按住 ZL+ZR 可试用 libmpv 常驻 OpenGL、断点续播和轻量缩放，实机硬解及稳定性待验证；实验模式暂仅支持直连。",
-    "sha256": "8b79deca12741ba9d04c8a57490deeb8a27594391a3aa92e6d36edc98fc438c7"
-  },
-  {
-    "version": "1.1.3-beta.9",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.9/ANIMEX-1.1.3-beta.9.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.1.3 beta9：修复白色灯条下筛选选中文字不可见；根据选中底色自动选择深浅文字，保留 Beta 8 播放逻辑。libmpv 尚未接入。",
-    "sha256": "be7d01baa675ad0924cfb4f681e5c94767159eca364cc3f9658ee82dbbc4734f"
-  },
-  {
-    "version": "1.1.3-beta.8",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.8/ANIMEX-1.1.3-beta.8.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.1.3 beta8：退出闪退缓解：默认稳定 CPU 路径，GPU 实验模式可选，取消退出 GPU 回读，增加退出诊断；实机待验证",
-    "sha256": "a42226f7bb4765416a98a51e5aaaf0fa6779c4fa01925c3e02ff76b58bf10b47"
-  },
-  {
-    "version": "1.1.3-beta.7",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.7/ANIMEX-1.1.3-beta.7.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.1.3 beta7：完整应用模式默认开启 GPU 渲染，保留 CPU 解码、异常回退和按需控制层纹理；libmpv 尚未接入，实机待验证",
-    "sha256": "e16799472c55d4a2d7dbf9fed4ef538978abea6dc8b517d5036439508eac4a47"
-  },
-  {
-    "version": "1.1.3-beta.6",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.6/ANIMEX-1.1.3-beta.6.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "5a5d4d33e8b86bcaeba637972e605834eeae25ec2c21c1140b75d79293e82fb5"
-  },
-  {
-    "version": "1.1.3-beta.5",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.5/ANIMEX-1.1.3-beta.5.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "df97e1e42aecbeb7f6919ca7d0b3b2a676650ba30c97c5215cae742038e5336c"
-  },
-  {
-    "version": "1.1.3-beta.4",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.4/ANIMEX-1.1.3-beta.4.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "2492ebdf28f942db298d6a3db9738884e3603560bcf37012857b0511d1479b6a"
-  },
-  {
-    "version": "1.1.3-beta.3",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.3/ANIMEX-1.1.3-beta.3.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "eafefbb6d701fad778570844d0dcb63bbc827009e9469a6be8e6f9bec0be08a0"
-  },
-  {
-    "version": "1.1.3-beta.2",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.2/ANIMEX-1.1.3-beta.2.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "58a4dbabb5d4e196cc21dee9b2179a3608b508e860c1ae592b928c80e54f50e4"
-  },
-  {
-    "version": "1.1.3-beta.1",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.1/ANIMEX-1.1.3-beta.1.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "14ba873717de3b5a82feb1a09fe609eefcdcbfd3f91e813cf54d2279046c37e5"
-  },
-  {
-    "version": "1.1.2-beta.8",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.8/ANIMEX-1.1.2-beta.8.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "ae4c376d0c905408558366338d4f5ffb7fcabc5ed7f2da6f1d55ac51278f63fe"
-  },
-  {
-    "version": "1.1.2-beta.7",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.7/ANIMEX-1.1.2-beta.7.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "ca888563f14463f82ae5320271d29689d01301d5844ba664354bfddb51212586"
-  },
-  {
-    "version": "1.1.2-beta.6",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.6/ANIMEX-1.1.2-beta.6.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "898e63d36c454876acde512a7998cb574324d0f1c0d3e41f85936c3507c6f898"
-  },
-  {
-    "version": "1.1.2-beta.5",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.5/ANIMEX-1.1.2-beta.5.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "002cfdcf663355d96eb81ba89c10e09b7d4033db3ce87d2bad25cae4f8f7078a"
-  },
-  {
-    "version": "1.1.2-beta.4",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.4/ANIMEX-1.1.2-beta.4.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "f7c5605b89877abe2671b688870669202639c5f796b49d2cb1c1709af040d148"
-  },
-  {
-    "version": "1.1.2-beta.3",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.3/ANIMEX-1.1.2-beta.3.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "3aa85c3e2e507e95b0019ce38feba008435a1333963fbf16ea1140a12d2b4612"
-  },
-  {
-    "version": "1.1.2-beta.2",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.2/ANIMEX-1.1.2-beta.2.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "43d4b5cf2fa2626bc4b5f7db0607dde05ad001d1f86fe65899be5c5a1046fcf3"
-  },
-  {
-    "version": "1.1.2-beta.1",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.1/ANIMEX-1.1.2-beta.1.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "01ce22201e91012a75ba8ade5715dcda8af746e88b77142a4ab772bc88ef2e07"
-  },
-  {
-    "version": "1.1.1-beta.1",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.1-beta.1/ANIMEX-1.1.1-beta.1.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "dba785a11cc644dcb86cb9071411ec442548cea8b0a49e4e8853fec414da3329"
-  },
-  {
-    "version": "1.1.0-beta.2",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.0-beta.2/ANIMEX-1.1.0-beta.2.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "85fec94b288f19e2eb2d8bbb3ec23a7ddf39bf615c2b5dfd3a8e25b5f0110a5d"
-  },
-  {
-    "version": "1.1.0-beta.1",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.0-beta.1/ANIMEX-1.1.0-beta.1.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "05f2aec925c36885368afc7f81f3ab731546fa4c6d8ef90948916a9bbd784a91"
-  },
-  {
-    "version": "1.0.9-beta.6",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.6/ANIMEX-1.0.9-beta.6.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "d32274b4bb1dfebf6c6f21766b4a7ae8d2201a846b23d308f16e315928d56d07"
-  },
-  {
-    "version": "1.0.9-beta.5",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.5/ANIMEX-1.0.9-beta.5.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "56cdb8fbbf3e78cf59e79c82ce476b309a7095f342610a2a49e72ce5937248ee"
-  },
-  {
-    "version": "1.0.9-beta.4",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.4/ANIMEX-1.0.9-beta.4.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "e60e3adae7ab64f3c15011d436ab1f4a4f407e4b13b631e040f98b4c8864d427"
-  },
-  {
-    "version": "1.0.9-beta.3",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.3/ANIMEX-1.0.9-beta.3.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "512b26bf8a1ed7c12c392e1b4aa7410757d03ee11049f45650818cd027f4343a"
-  },
-  {
-    "version": "1.0.9-beta.2",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.2/ANIMEX-1.0.9-beta.2.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "22bd6bce263616d0ea8203f0a0980254a17a1d6bf795e53aa4bea932f4fece81"
-  },
-  {
-    "version": "1.0.9-beta.1",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.1/ANIMEX-1.0.9-beta.1.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "Beta test build",
-    "sha256": "cdcc3c6ce71535c5b6ae72ba4a0b0cc725fd6ee387387fbff5c061bbe07ed71b"
-  },
-  {
-    "version": "1.0.8-beta.31",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.31/ANIMEX-1.0.8-beta.31.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.31/ANIMEX-1.0.8-beta.31.nro",
-    "notes": "基于正式版 1.0.7 的软件解码与帧缓冲路径排查退出播放器和切换端口崩溃。暂时关闭硬解码及 GPU 绘制，CPU 占用可能增加。Switch 编译和回归通过，退出与切换端口仍需真机验证。",
-    "sha256": "13ee48f33be779371bd65ff2b81389a1ed559920d8c517070e68753a08efac0d"
-  },
-  {
-    "version": "1.0.8-beta.30",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.30/ANIMEX-1.0.8-beta.30.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.30/ANIMEX-1.0.8-beta.30.nro",
-    "notes": "修复 GPU 回退失败后的帧缓冲访问。硬解打开失败时在同一视频轨重试软解，播放中回退时重新同步音画。电影 HLS 大幅快进等待带有效时间戳的目标画面。Switch 编译和自动回归已通过，OLED／Lite 真机仍待验证。",
-    "sha256": "7e9cc0294a7570cd6bcb874f27bd8b1a4a2604e38fedc2657fdf482f7ff5b065"
-  },
-  {
-    "version": "1.0.8-beta.28",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.28/ANIMEX-1.0.8-beta.28.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.28/ANIMEX-1.0.8-beta.28.nro",
-    "notes": "1.0.8 beta28：修正 GPU 回退后的旧图像缓冲和帧生命周期，校验行距及缓冲边界；控制栏隐藏时减少 CPU 重绘；保留 beta27 黑边修复与既有功能",
-    "sha256": "82fa93f009c1384576b843fc590b56d36855184003a48dd2c0bb981426bbddde"
-  },
-  {
-    "version": "1.0.8-beta.27",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.27/ANIMEX-1.0.8-beta.27.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.27/ANIMEX-1.0.8-beta.27.nro",
-    "notes": "1.0.8 beta27：播放稳定性热修：硬解完整缓冲、单线程与 GPU 窗口回退修正；去除播放器片名集数黑边；保留 beta26 功能",
-    "sha256": "71a50045ef24771b34dc012aaef3395941fe0cb75be31c679cf56fccd20881c4"
-  },
-  {
-    "version": "1.0.8-beta.26",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.26/ANIMEX-1.0.8-beta.26.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.26/ANIMEX-1.0.8-beta.26.nro",
-    "notes": "1.0.8 beta26：封面预载、分类首批显示、HLS 大幅度定位和联通分片兼容；新增 NVDEC 硬解与 GPU 绘制，失败自动回退；测试端口改名在线动漫2",
-    "sha256": "af6ef37a8cb2bba236245ccd7cfbaa25ff25c0179bca307cd56dc33998cea121"
-  },
-  {
-    "version": "1.0.8-beta.25",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.25/ANIMEX-1.0.8-beta.25.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.25/ANIMEX-1.0.8-beta.25.nro",
-    "notes": "1.0.8 beta25：修复 Angel Beats! 1878 集数空白，兼容 /detail/1878 和同编号原版 API 回退；保留 beta24 的封面、主题和播放逻辑",
-    "sha256": "686c2d1cdb27954656b4fdc22a1698e4451e3c3debb3a7a02e6d7a39b1d283ae"
-  },
-  {
-    "version": "1.0.8-beta.24",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.24/ANIMEX-1.0.8-beta.24.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.24/ANIMEX-1.0.8-beta.24.nro",
-    "notes": "1.0.8 beta24：封面处理全面回归 1.0.7 原始效果，去除异步超分突然提亮，保留 1.0.8 其他播放与在线功能",
-    "sha256": "fc06d7237df796486f22c354aca09fd48d5ae47ee80bc903fbaab59ab598ccca"
-  },
-  {
-    "version": "1.0.8-beta.23",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.23/ANIMEX-1.0.8-beta.23.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.23/ANIMEX-1.0.8-beta.23.nro",
-    "notes": "1.0.8 beta23：同封面离线 2x/4x 轮廓清晰化、原尺寸高清封面优先、Switch SD 背景缓存；保留不串番限制",
-    "sha256": "279b46703d2b0d200c3d68df723ada4bb398c03eec238e7d9a9aa24060e7c0e9"
-  },
-  {
-    "version": "1.0.8-beta.22",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.22/ANIMEX-1.0.8-beta.22.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.22/ANIMEX-1.0.8-beta.22.nro",
-    "notes": "1.0.8 beta22：四端背景严格跟随当前封面；仅接受画面一致的高清原版封面，禁止串番及剧照替换",
-    "sha256": "a8dd9218326d47ac72abb9d769d7902d3b7725ee952bf747c61c2063af973de6"
-  },
-  {
-    "version": "1.0.8-beta.21",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.21/ANIMEX-1.0.8-beta.21.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.21/ANIMEX-1.0.8-beta.21.nro",
-    "notes": "1.0.8 beta21：按阶段定位动漫高清壁纸接口故障，Bangumi 无精确匹配时安全尝试 AniList 直接检索",
-    "sha256": "29d3070b41f65a137288303efd46dd2c0d2977a7a88873b89c03e8942a38aae7"
-  },
-  {
-    "version": "1.0.8-beta.20",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.20/ANIMEX-1.0.8-beta.20.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.20/ANIMEX-1.0.8-beta.20.nro",
-    "notes": "1.0.8 beta20：保留验证的英文/罗马字片名，提高高清壁纸匹配率并增加分辨率和下载故障诊断",
-    "sha256": "07b2ca5b173e372c123a726f760382d2e766ce6ff18e2c28460f206704c2c85d"
-  },
-  {
-    "version": "1.0.8-beta.19",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.19/ANIMEX-1.0.8-beta.19.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.19/ANIMEX-1.0.8-beta.19.nro",
-    "notes": "1.0.8 beta19：修复高清壁纸后台线程无法启动及数千次重复重试，保留四端动态铺满背景",
-    "sha256": "cf6855ca49243e19ebd0f71359a0de117bbc0887ebd8f94a3e900b018439708c"
-  },
-  {
-    "version": "1.0.8-beta.18",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.18/ANIMEX-1.0.8-beta.18.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.18/ANIMEX-1.0.8-beta.18.nro",
-    "notes": "1.0.8 beta18：高清壁纸与选集详情异步并行，壁纸诊断文件保留所有阶段及来源信息",
-    "sha256": "411e3a0df577c08a4a0667a8d14c3a2b75b01e0bae78f921eb3ac2d3f6f9a684"
-  },
-  {
-    "version": "1.0.8-beta.17",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.17/ANIMEX-1.0.8-beta.17.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.17/ANIMEX-1.0.8-beta.17.nro",
-    "notes": "1.0.8 beta17：修复壁纸诊断文件缺失，进入详情即写入；记录高清下载结果，继续保留动态壁纸",
-    "sha256": "5a9f6dbc4240a55f8be097b93d7531ec49e8df339f02f0717a1369d627c95ff0"
-  },
-  {
-    "version": "1.0.8-beta.16",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.16/ANIMEX-1.0.8-beta.16.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.16/ANIMEX-1.0.8-beta.16.nro",
-    "notes": "1.0.8 beta16：修复四端选集页灰底，恢复动态壁纸铺满；自动下载高清横图并优先展示",
-    "sha256": "8b54861a1b55eb6113e7da0507df2317a9a6027eb7a52ad867b52df4e3448fc4"
-  },
-  {
-    "version": "1.0.8-beta.15",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.15/ANIMEX-1.0.8-beta.15.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.15/ANIMEX-1.0.8-beta.15.nro",
-    "notes": "1.0.8 beta15：四端共用高分辨率背景下载和缓存，低清素材不强制放大；播放器保持原样",
-    "sha256": "b16f54eddc45f2e314732bbae3e1c25434af283be8be87a27560113183968cc0"
-  },
-  {
-    "version": "1.0.8-beta.14",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.14/ANIMEX-1.0.8-beta.14.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.14/ANIMEX-1.0.8-beta.14.nro",
-    "notes": "1.0.8 beta14：新增同作品高清横版原图来源、实际尺寸日志；保留 beta13 其他功能",
-    "sha256": "e31b013119a16c926a3630ebb02470472bb51e516ac6b8be5010bc5f784bb235"
-  },
-  {
-    "version": "1.0.8-beta.13",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.13/ANIMEX-1.0.8-beta.13.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.13/ANIMEX-1.0.8-beta.13.nro",
-    "notes": "1.0.8 beta13：Otage 高清壁纸源、原生画面锐化与安全回退；其余功能保持 beta12",
-    "sha256": "3ac6d1839557d58b7110a8ddb42b934be35c2b764df77d562ab8a962ed78a0cd"
-  },
-  {
-    "version": "1.0.8-beta.12",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.12/ANIMEX-1.0.8-beta.12.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.12/ANIMEX-1.0.8-beta.12.nro",
-    "notes": "1.0.8 beta12：Otage 选集全屏背景、公开搜索、分类切换与在线更新修复整合测试版",
-    "sha256": "ca99b61fabcd7ed9b9b22e7844baed4d96f7378aef4c8c1be8d32e3b4f4981c6"
-  },
-  {
-    "version": "1.0.8-beta.11",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.11/ANIMEX-1.0.8-beta.11.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.11/ANIMEX-1.0.8-beta.11.nro",
-    "notes": "1.0.8 beta11：Otage 全屏高清背景、官方搜索接口及快速分类切换；保留 beta10 在线更新修复",
-    "sha256": "43d2420b5769b61b670c8116603fb5f4012645082e57078e48bba32989d15a18"
-  },
-  {
-    "version": "1.0.8-beta.10",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.10/ANIMEX-1.0.8-beta.10.nro",
-    "download_url_cn": "",
-    "download_url_backup": "https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.10/ANIMEX-1.0.8-beta.10.nro",
-    "notes": "1.0.8 beta10：国际在线更新启用 SHA256 校验的备用线路、失败诊断；视频源与 UI 不变",
-    "sha256": "657832a5f20e3bf0d6a041953bf069ebc0b451c44f106026b06d3359be802c29"
-  },
-  {
-    "version": "1.0.8-beta.9",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.9/ANIMEX-1.0.8-beta.9.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta9：Otage 严格匹配高清横版背景，原站低清封面不再暴力放大；不修改播放器",
-    "sha256": "275d0926cdb688ad9d5be018f9124c462cb8be2d2ae4a4f4b810547d05df927f"
-  },
-  {
-    "version": "1.0.8-beta.8",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.8/ANIMEX-1.0.8-beta.8.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta8：修复 Switch 原生 1280x670 背景一次渲染、改善低清拉伸，不影响其他端口",
-    "sha256": "42e1ec1fb1a3cb32673c447ff6d4d0e9bdd2f4f65a1f1a8c543627aab40f7ab8"
-  },
-  {
-    "version": "1.0.8-beta.7",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.7/ANIMEX-1.0.8-beta.7.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta7：修复 Otage 集数和简介、精准搜索、快速分类切换与封面画质",
-    "sha256": "54dffdcd0d8bf898a397efe41c85d0b2326a1f47510e6bad2fe13e45aa54b1cd"
-  },
-  {
-    "version": "1.0.8-beta.6",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.6/ANIMEX-1.0.8-beta.6.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta6：Otage 官网分类、线路选择与后台高清背景；播放逻辑保留",
-    "sha256": "9362a11bf3b41c76024231cd231b266bc0c155651fed80a355ab42c358e1b31f"
-  },
-  {
-    "version": "1.0.8-beta.5",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.5/ANIMEX-1.0.8-beta.5.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta5：删除 Lanerc，新增 Otage 动漫分类、选集及公开播放页解析；真机播放待验证",
-    "sha256": "9189e7afc36c7d772731d3de0131f6a367633908f16fc82cff0250ac39dcac13"
-  },
-  {
-    "version": "1.0.8-beta.4",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.4/ANIMEX-1.0.8-beta.4.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta4：移除 Ofan；Lanerc 线路标签、公开媒体预检与错误提示",
-    "sha256": "2d876c41293584f7ebd96655ac476e315a1d36f66cc5dd0566bceffe6d9f69c0"
-  },
-  {
-    "version": "1.0.8-beta.3",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.3/ANIMEX-1.0.8-beta.3.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta3：Lanerc POST 与选集修复；Omofuna 目录和选集解析修复",
-    "sha256": "47cbf521f63acb31078de0d9f8a0d54b476216bca99a4b52a167d553379f2c27"
-  },
-  {
-    "version": "1.0.8-beta.2",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.2/ANIMEX-1.0.8-beta.2.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta2：在线更新后自动创建 Omofuna 与 Lanerc 外置源 CFG；保留用户已有配置",
-    "sha256": "a9064089b8150bcc166e0bd4b9b026374697bf576e390ccddb1d4c833289ae6b"
-  },
-  {
-    "version": "1.0.8-beta.1",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.1/ANIMEX-1.0.8-beta.1.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.8 beta1：Omofuna 目录与选集；Lanerc 测试源",
-    "sha256": "cb70501108136c9b40bf695030abda065796793347eae4ac159de112431e1cea"
-  },
-  {
-    "version": "1.0.7",
-    "channel": "stable",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7/ANIMEX-1.0.7.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 正式版 · 已从 beta23 转正。此条目用于 beta 用户直接升级 Stable；安装完成后自动切换到正式版。",
-    "sha256": "5f1021fce75c6380ac061dbf6620de39edb964ee092c5b755d4bd7cb6b314771"
-  },
-  {
-    "version": "1.0.7-beta.23",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.23/ANIMEX-1.0.7-beta23.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta23：移除在线动漫2(agekk)，旧配置隐藏且不删除SD文件；原在线动漫及成人端不变；保留beta21的白色主题70%灰框。",
-    "sha256": "8b3da032663f68372ff4d1b72ed43a120234aff0329b40fa96a7e3113ad09ad3"
-  },
-  {
-    "version": "1.0.7-beta.22",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.22/ANIMEX-1.0.7-beta22.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta22：新增独立在线动漫2(agekk)六大分类及详情选集网页解析；成人端、播放器和 UI 保持 beta21；在线搜索和播放仍待 Switch 实机验证",
-    "sha256": "21ffa7b2cb98711a0f5866b3a4219f95863870c0b9ab9cc58f6f214c4091fc76"
-  },
-  {
-    "version": "1.0.7-beta.21",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.21/ANIMEX-1.0.7-beta21.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta21：白色主题简介、集数和封面框直接使用灰色填充（RGB 102/106/112），不透明度70%，白字边框不变；深色主题及其他功能原样保留；实机待确认",
-    "sha256": "40d918bd0aeb503a5d9c179d9d6cec7215f7251c955d85ebb9079fbe1a884459"
-  },
-  {
-    "version": "1.0.7-beta.20",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.20/ANIMEX-1.0.7-beta20.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta20：白色模式三个框统一RGB 186/188/190、96%填充、轻微磨砂、白色文字；深色模式保持原版不动；电影端既有功能不变；实机待验证",
-    "sha256": "96ea92ed2eca2fd22ab8ea0e0b7fbc6f2a373c69defae59e29dbe12827f3cf51"
-  },
-  {
-    "version": "1.0.7-beta.19",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.19/ANIMEX-1.0.7-beta19.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta19：深色主题完整保持 beta18；白色主题三个框使用参考图中灰色圆角磨砂与白色文字；保留既有电影端搜索及网络修复；实机待验证",
-    "sha256": "b2374981fe07e9190dfd8c0ba037bdd1c3637bafe0068e8ef22283ac90ac3664"
-  },
-  {
-    "version": "1.0.7-beta.18",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.18/ANIMEX-1.0.7-beta18.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta18：深色主题简介、集数、封面框恢复原版深蓝样式；白色模式仅保留淡灰微透明磨砂；保留绝命毒师前四季和蜡笔小新前三季精准搜索及电影端网络报错修复；实机待验证",
-    "sha256": "eca9595cdf3e06071d7a9b43dd3a0250119a4b1a481ac9f056e8247239f94d93"
-  },
-  {
-    "version": "1.0.7-beta.17",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.17/ANIMEX-1.0.7-beta17.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta17：修复深浅主题下选集、简介、封面外框的灰色磨砂填充与文字对比；电影端增加绝命毒师/蜡笔小新前三季精准分季搜索，按上游真实条目匹配，保留既有网络报错修正；实机待验证",
-    "sha256": "64eccbe89b08beeedc6600702326c8d8f6c6a3add1c9d3a1639fd7f6d8373a56"
-  },
-  {
-    "version": "1.0.7-beta.16",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.16/ANIMEX-1.0.7-beta16.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta16：白色主题简介、选集、封面外框改为淡灰微透明磨砂；电影端修复HTTP No error误报并保留二次解析失败原因；不改其他端播放器，三部缺封面影片的上游可用性仍需实机验证",
-    "sha256": "0522e0948b439647b91fa649b84ec14b10b44ac2421681de86ee9223e3c90e92"
-  },
-  {
-    "version": "1.0.7-beta.15",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.15/ANIMEX-1.0.7-beta15.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta15：移除播放器画质切换，白色主题选集及简介框改为半透明模糊磨砂，保留视频自动选流、播放与快进、固定 A/B/X/L 按钮；实机待验证",
-    "sha256": "9111b4c1dff44f9744bf82c437338ba45dce4bf1e7be2ddc4d233c35d4db18c5"
-  },
-  {
-    "version": "1.0.7-beta.14",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.14/ANIMEX-1.0.7-beta14.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta14：白色模式下封面外框、简介框、集数框调整为淡灰色并提高文字对比；保留原封面、圆形抗锯齿、固定 A/B/X/L 按钮及播放器逻辑，实机待验证",
-    "sha256": "e19b12a3532796ac5afba07a58a274936b542142159b7f1db082f79d6591ce89"
-  },
-  {
-    "version": "1.0.7-beta.13",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.13/ANIMEX-1.0.7-beta13.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta13：优化圆形按钮/环形图标绘制性能，并与 beta12 逐像素回归比对；保留固定手柄按钮颜色与白底选集文字，封面和播放器不变；实机待验证",
-    "sha256": "8b00185b540d6c400166c032d52646265523365e9b3d800a86b1fb9ac11d0751"
-  },
-  {
-    "version": "1.0.7-beta.12",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.12/ANIMEX-1.0.7-beta12.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta12：圆形按钮抗锯齿、固定 A/B/X/L 颜色、白底选集页简介及集数深色文字；保留 beta11 单双击主题记忆，封面/播放器不变；实机待验证",
-    "sha256": "1fee3ca8b49a79c2bed90211422a01509808c2ca4d48ffce7f3a3788d198a177"
-  },
-  {
-    "version": "1.0.7-beta.11",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.11/ANIMEX-1.0.7-beta11.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta11：删除额外配色UI；右上『服务正常』单击换强调色、快速双击深蓝/白底切换，分别保存。保留封面与播放器逻辑；Switch实机待验证",
-    "sha256": "377f5f5af8724c60dfe3e2b3bb51878f779b14de97740d937ac9e2b5cc027a2b"
-  },
-  {
-    "version": "1.0.7-beta.10",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.10/ANIMEX-1.0.7-beta10.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta10：八种完整界面主题，触摸服务圆点或 R3 切换并保存；首页、搜索、选集、筛选、公告和前端统一换色。封面与播放器不变，实机待验证",
-    "sha256": "a6d0f93820d81503f7d85d359b1e5b48dc7fb502495c856c23c0cef58b89098d"
-  },
-  {
-    "version": "1.0.7-beta.9",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.9/ANIMEX-1.0.7-beta9.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta9：前端/设置/首页/搜索/筛选/选集/公告共用颜色圆点，点击即换色且保留记忆；播放器延续 beta8，实机待验证",
-    "sha256": "3a1937fd39d0656c5c04ee7aa7d5b2b1872b7af2a7c8bcdc974169f34cdd5b89"
-  },
-  {
-    "version": "1.0.7-beta.8",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.8/ANIMEX-1.0.7-beta8.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta8：播放器右上角新增真实 HLS 720p / 1080p 画质选择。仅双清晰度线路可切换，保留当前集及进度；继承 beta7 的在线动漫2/刷新提示移除、稳定性与电影端优化。掌机仍输出720p，Switch实机待验证。",
-    "sha256": "055d26737d1d0af9647d4cbd6c29d69afe94293cb70819978c3bc09b54e2921f"
-  },
-  {
-    "version": "1.0.7-beta.7",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.7/ANIMEX-1.0.7-beta7.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta7：移除刷新提示 UI 与在线动漫2，优化后台任务取消稳定性；电影端新增六季源站搜索快捷入口，封面与播放器逻辑不变；实机待验证",
-    "sha256": "2ce53bac4c5de68d7613b36cce890084e242224909cf1c799cf2455280dc2585"
-  },
-  {
-    "version": "1.0.7-beta.6",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.6/ANIMEX-1.0.7-beta6.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta6：在线动漫2适配 cn.agekkkk.com，优化首页推荐稳定性及首次显示速度，新增紫色 Y 换一批 UI；Switch 实机待验证",
-    "sha256": "322d0922a055264703d8cedd3bd8905f716fd29d7b7321695160bfa6b8ee5e6f"
-  },
-  {
-    "version": "1.0.7-beta.5",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.5/ANIMEX-1.0.7-beta5.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta5：修复选集背景放大马赛克，双线性平滑与柔化、增强文字对比；Switch 实机待验证",
-    "sha256": "17dd6e45d31610bf8c3ba9bb1dae6293ebd1b2111e2db7611b89df5e429f1cd5"
-  },
-  {
-    "version": "1.0.7-beta.4",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.4/ANIMEX-1.0.7-beta4.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta4：修复 beta3 在 Switch 上选集页背景仍为黑色的问题；Switch 实机待验证",
-    "sha256": "a4316b2e31bb2e836b4adc5756d1834607eba080cba0c29ced25eda07ff3e4ce"
-  },
-  {
-    "version": "1.0.7-beta.3",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.3/ANIMEX-1.0.7-beta3.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta3：选集页封面动态背景、简介与六列选集按效果图布局；Switch 实机待验证",
-    "sha256": "297adaf7f505ad4619fe556e72ff8f1728afd1a9c5611b0db3584756b46f5f6c"
-  },
-  {
-    "version": "1.0.7-beta.2",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.2/ANIMEX-1.0.7-beta2.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta2：作品选集动态封面背景与在线动漫2；需 Switch 实机验证",
-    "sha256": "ca9fc5f662e1d628293e8ac708844f090b81c8f132ffec07db91642b4b9be4c5"
-  },
-  {
-    "version": "1.0.7-beta.1",
-    "channel": "beta",
-    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.1/ANIMEX-1.0.7-beta1.nro",
-    "download_url_cn": "",
-    "download_url_backup": "",
-    "notes": "1.0.7 beta1：作品选集动态封面背景与在线动漫2；需 Switch 实机验证",
-    "sha256": "54296bf655eb15cf39d6e70fe779eea7d9e24da2485da30ab3350c80551ec1c8"
-  }
+{"version":"1.1.3-beta.13","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.13/ANIMEX-1.1.3-beta.13.nro","download_url_cn":"","download_url_backup":"","notes":"1.1.3 beta13：基于 Beta 11 新增软件内播放器引擎选择，按 A 切换，按 + 退出后重新启动，无需 ZL+ZR；异常退出自动恢复稳定播放器；新引擎仅支持完整应用模式和直连，待实机验证。","sha256":"1eb42722656e34d8c5f5abb5103bb922a0c3bfc720e4ff87d6efc2df6cd3a58c"},
+{"version":"1.1.3-beta.11","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.11/ANIMEX-1.1.3-beta.11.nro","download_url_cn":"","download_url_backup":"","notes":"1.1.3 beta11：新增 libmpv 异常退出保护、OpenGL 启动预检及快进首帧耗时记录；正常启动仍走稳定播放器，完整应用模式按住 ZL+ZR 试用新引擎，异常后正常启动一次可重新启用；实验模式暂仅支持直连，待真机验证。","sha256":"c409587eb52fbac0c9b83762aa1182a28c1a22392729c7ea51e1243ede83d34b"},
+{"version":"1.1.3-beta.10","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.10/ANIMEX-1.1.3-beta.10.nro","download_url_cn":"","download_url_backup":"","notes":"1.1.3 beta10：保留 Beta 9 稳定播放器及字体修复；完整应用模式启动时按住 ZL+ZR 可试用 libmpv 常驻 OpenGL、断点续播和轻量缩放，实机硬解及稳定性待验证；实验模式暂仅支持直连。","sha256":"8b79deca12741ba9d04c8a57490deeb8a27594391a3aa92e6d36edc98fc438c7"},
+{"version":"1.1.3-beta.9","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.9/ANIMEX-1.1.3-beta.9.nro","download_url_cn":"","download_url_backup":"","notes":"1.1.3 beta9：修复白色灯条下筛选选中文字不可见；根据选中底色自动选择深浅文字，保留 Beta 8 播放逻辑。libmpv 尚未接入。","sha256":"be7d01baa675ad0924cfb4f681e5c94767159eca364cc3f9658ee82dbbc4734f"},
+{"version":"1.1.3-beta.8","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.8/ANIMEX-1.1.3-beta.8.nro","download_url_cn":"","download_url_backup":"","notes":"1.1.3 beta8：退出闪退缓解：默认稳定 CPU 路径，GPU 实验模式可选，取消退出 GPU 回读，增加退出诊断；实机待验证","sha256":"a42226f7bb4765416a98a51e5aaaf0fa6779c4fa01925c3e02ff76b58bf10b47"},
+{"version":"1.1.3-beta.7","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.7/ANIMEX-1.1.3-beta.7.nro","download_url_cn":"","download_url_backup":"","notes":"1.1.3 beta7：完整应用模式默认开启 GPU 渲染，保留 CPU 解码、异常回退和按需控制层纹理；libmpv 尚未接入，实机待验证","sha256":"e16799472c55d4a2d7dbf9fed4ef538978abea6dc8b517d5036439508eac4a47"},
+{"version":"1.1.3-beta.6","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.6/ANIMEX-1.1.3-beta.6.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"5a5d4d33e8b86bcaeba637972e605834eeae25ec2c21c1140b75d79293e82fb5"},
+{"version":"1.1.3-beta.5","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.5/ANIMEX-1.1.3-beta.5.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"df97e1e42aecbeb7f6919ca7d0b3b2a676650ba30c97c5215cae742038e5336c"},
+{"version":"1.1.3-beta.4","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.4/ANIMEX-1.1.3-beta.4.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"2492ebdf28f942db298d6a3db9738884e3603560bcf37012857b0511d1479b6a"},
+{"version":"1.1.3-beta.3","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.3/ANIMEX-1.1.3-beta.3.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"eafefbb6d701fad778570844d0dcb63bbc827009e9469a6be8e6f9bec0be08a0"},
+{"version":"1.1.3-beta.2","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.2/ANIMEX-1.1.3-beta.2.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"58a4dbabb5d4e196cc21dee9b2179a3608b508e860c1ae592b928c80e54f50e4"},
+{"version":"1.1.3-beta.1","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.1/ANIMEX-1.1.3-beta.1.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"14ba873717de3b5a82feb1a09fe609eefcdcbfd3f91e813cf54d2279046c37e5"},
+{"version":"1.1.2-beta.8","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.8/ANIMEX-1.1.2-beta.8.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"ae4c376d0c905408558366338d4f5ffb7fcabc5ed7f2da6f1d55ac51278f63fe"},
+{"version":"1.1.2-beta.7","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.7/ANIMEX-1.1.2-beta.7.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"ca888563f14463f82ae5320271d29689d01301d5844ba664354bfddb51212586"},
+{"version":"1.1.2-beta.6","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.6/ANIMEX-1.1.2-beta.6.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"898e63d36c454876acde512a7998cb574324d0f1c0d3e41f85936c3507c6f898"},
+{"version":"1.1.2-beta.5","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.5/ANIMEX-1.1.2-beta.5.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"002cfdcf663355d96eb81ba89c10e09b7d4033db3ce87d2bad25cae4f8f7078a"},
+{"version":"1.1.2-beta.4","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.4/ANIMEX-1.1.2-beta.4.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"f7c5605b89877abe2671b688870669202639c5f796b49d2cb1c1709af040d148"},
+{"version":"1.1.2-beta.3","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.3/ANIMEX-1.1.2-beta.3.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"3aa85c3e2e507e95b0019ce38feba008435a1333963fbf16ea1140a12d2b4612"},
+{"version":"1.1.2-beta.2","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.2/ANIMEX-1.1.2-beta.2.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"43d4b5cf2fa2626bc4b5f7db0607dde05ad001d1f86fe65899be5c5a1046fcf3"},
+{"version":"1.1.2-beta.1","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2-beta.1/ANIMEX-1.1.2-beta.1.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"01ce22201e91012a75ba8ade5715dcda8af746e88b77142a4ab772bc88ef2e07"},
+{"version":"1.1.1-beta.1","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.1-beta.1/ANIMEX-1.1.1-beta.1.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"dba785a11cc644dcb86cb9071411ec442548cea8b0a49e4e8853fec414da3329"},
+{"version":"1.1.0-beta.2","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.0-beta.2/ANIMEX-1.1.0-beta.2.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"85fec94b288f19e2eb2d8bbb3ec23a7ddf39bf615c2b5dfd3a8e25b5f0110a5d"},
+{"version":"1.1.0-beta.1","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.0-beta.1/ANIMEX-1.1.0-beta.1.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"05f2aec925c36885368afc7f81f3ab731546fa4c6d8ef90948916a9bbd784a91"},
+{"version":"1.0.9-beta.6","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.6/ANIMEX-1.0.9-beta.6.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"d32274b4bb1dfebf6c6f21766b4a7ae8d2201a846b23d308f16e315928d56d07"},
+{"version":"1.0.9-beta.5","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.5/ANIMEX-1.0.9-beta.5.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"56cdb8fbbf3e78cf59e79c82ce476b309a7095f342610a2a49e72ce5937248ee"},
+{"version":"1.0.9-beta.4","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.4/ANIMEX-1.0.9-beta.4.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"e60e3adae7ab64f3c15011d436ab1f4a4f407e4b13b631e040f98b4c8864d427"},
+{"version":"1.0.9-beta.3","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.3/ANIMEX-1.0.9-beta.3.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"512b26bf8a1ed7c12c392e1b4aa7410757d03ee11049f45650818cd027f4343a"},
+{"version":"1.0.9-beta.2","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.2/ANIMEX-1.0.9-beta.2.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"22bd6bce263616d0ea8203f0a0980254a17a1d6bf795e53aa4bea932f4fece81"},
+{"version":"1.0.9-beta.1","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.9-beta.1/ANIMEX-1.0.9-beta.1.nro","download_url_cn":"","download_url_backup":"","notes":"Beta test build","sha256":"cdcc3c6ce71535c5b6ae72ba4a0b0cc725fd6ee387387fbff5c061bbe07ed71b"},
+{"version":"1.0.8-beta.31","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.31/ANIMEX-1.0.8-beta.31.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.31/ANIMEX-1.0.8-beta.31.nro","notes":"基于正式版 1.0.7 的软件解码与帧缓冲路径排查退出播放器和切换端口崩溃。暂时关闭硬解码及 GPU 绘制，CPU 占用可能增加。Switch 编译和回归通过，退出与切换端口仍需真机验证。","sha256":"13ee48f33be779371bd65ff2b81389a1ed559920d8c517070e68753a08efac0d"},
+{"version":"1.0.8-beta.30","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.30/ANIMEX-1.0.8-beta.30.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.30/ANIMEX-1.0.8-beta.30.nro","notes":"修复 GPU 回退失败后的帧缓冲访问。硬解打开失败时在同一视频轨重试软解，播放中回退时重新同步音画。电影 HLS 大幅快进等待带有效时间戳的目标画面。Switch 编译和自动回归已通过，OLED／Lite 真机仍待验证。","sha256":"7e9cc0294a7570cd6bcb874f27bd8b1a4a2604e38fedc2657fdf482f7ff5b065"},
+{"version":"1.0.8-beta.28","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.28/ANIMEX-1.0.8-beta.28.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.28/ANIMEX-1.0.8-beta.28.nro","notes":"1.0.8 beta28：修正 GPU 回退后的旧图像缓冲和帧生命周期，校验行距及缓冲边界；控制栏隐藏时减少 CPU 重绘；保留 beta27 黑边修复与既有功能","sha256":"82fa93f009c1384576b843fc590b56d36855184003a48dd2c0bb981426bbddde"},
+{"version":"1.0.8-beta.27","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.27/ANIMEX-1.0.8-beta.27.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.27/ANIMEX-1.0.8-beta.27.nro","notes":"1.0.8 beta27：播放稳定性热修：硬解完整缓冲、单线程与 GPU 窗口回退修正；去除播放器片名集数黑边；保留 beta26 功能","sha256":"71a50045ef24771b34dc012aaef3395941fe0cb75be31c679cf56fccd20881c4"},
+{"version":"1.0.8-beta.26","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.26/ANIMEX-1.0.8-beta.26.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.26/ANIMEX-1.0.8-beta.26.nro","notes":"1.0.8 beta26：封面预载、分类首批显示、HLS 大幅度定位和联通分片兼容；新增 NVDEC 硬解与 GPU 绘制，失败自动回退；测试端口改名在线动漫2","sha256":"af6ef37a8cb2bba236245ccd7cfbaa25ff25c0179bca307cd56dc33998cea121"},
+{"version":"1.0.8-beta.25","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.25/ANIMEX-1.0.8-beta.25.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.25/ANIMEX-1.0.8-beta.25.nro","notes":"1.0.8 beta25：修复 Angel Beats! 1878 集数空白，兼容 /detail/1878 和同编号原版 API 回退；保留 beta24 的封面、主题和播放逻辑","sha256":"686c2d1cdb27954656b4fdc22a1698e4451e3c3debb3a7a02e6d7a39b1d283ae"},
+{"version":"1.0.8-beta.24","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.24/ANIMEX-1.0.8-beta.24.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.24/ANIMEX-1.0.8-beta.24.nro","notes":"1.0.8 beta24：封面处理全面回归 1.0.7 原始效果，去除异步超分突然提亮，保留 1.0.8 其他播放与在线功能","sha256":"fc06d7237df796486f22c354aca09fd48d5ae47ee80bc903fbaab59ab598ccca"},
+{"version":"1.0.8-beta.23","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.23/ANIMEX-1.0.8-beta.23.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.23/ANIMEX-1.0.8-beta.23.nro","notes":"1.0.8 beta23：同封面离线 2x/4x 轮廓清晰化、原尺寸高清封面优先、Switch SD 背景缓存；保留不串番限制","sha256":"279b46703d2b0d200c3d68df723ada4bb398c03eec238e7d9a9aa24060e7c0e9"},
+{"version":"1.0.8-beta.22","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.22/ANIMEX-1.0.8-beta.22.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.22/ANIMEX-1.0.8-beta.22.nro","notes":"1.0.8 beta22：四端背景严格跟随当前封面；仅接受画面一致的高清原版封面，禁止串番及剧照替换","sha256":"a8dd9218326d47ac72abb9d769d7902d3b7725ee952bf747c61c2063af973de6"},
+{"version":"1.0.8-beta.21","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.21/ANIMEX-1.0.8-beta.21.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.21/ANIMEX-1.0.8-beta.21.nro","notes":"1.0.8 beta21：按阶段定位动漫高清壁纸接口故障，Bangumi 无精确匹配时安全尝试 AniList 直接检索","sha256":"29d3070b41f65a137288303efd46dd2c0d2977a7a88873b89c03e8942a38aae7"},
+{"version":"1.0.8-beta.20","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.20/ANIMEX-1.0.8-beta.20.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.20/ANIMEX-1.0.8-beta.20.nro","notes":"1.0.8 beta20：保留验证的英文/罗马字片名，提高高清壁纸匹配率并增加分辨率和下载故障诊断","sha256":"07b2ca5b173e372c123a726f760382d2e766ce6ff18e2c28460f206704c2c85d"},
+{"version":"1.0.8-beta.19","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.19/ANIMEX-1.0.8-beta.19.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.19/ANIMEX-1.0.8-beta.19.nro","notes":"1.0.8 beta19：修复高清壁纸后台线程无法启动及数千次重复重试，保留四端动态铺满背景","sha256":"cf6855ca49243e19ebd0f71359a0de117bbc0887ebd8f94a3e900b018439708c"},
+{"version":"1.0.8-beta.18","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.18/ANIMEX-1.0.8-beta.18.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.18/ANIMEX-1.0.8-beta.18.nro","notes":"1.0.8 beta18：高清壁纸与选集详情异步并行，壁纸诊断文件保留所有阶段及来源信息","sha256":"411e3a0df577c08a4a0667a8d14c3a2b75b01e0bae78f921eb3ac2d3f6f9a684"},
+{"version":"1.0.8-beta.17","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.17/ANIMEX-1.0.8-beta.17.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.17/ANIMEX-1.0.8-beta.17.nro","notes":"1.0.8 beta17：修复壁纸诊断文件缺失，进入详情即写入；记录高清下载结果，继续保留动态壁纸","sha256":"5a9f6dbc4240a55f8be097b93d7531ec49e8df339f02f0717a1369d627c95ff0"},
+{"version":"1.0.8-beta.16","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.16/ANIMEX-1.0.8-beta.16.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.16/ANIMEX-1.0.8-beta.16.nro","notes":"1.0.8 beta16：修复四端选集页灰底，恢复动态壁纸铺满；自动下载高清横图并优先展示","sha256":"8b54861a1b55eb6113e7da0507df2317a9a6027eb7a52ad867b52df4e3448fc4"},
+{"version":"1.0.8-beta.15","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.15/ANIMEX-1.0.8-beta.15.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.15/ANIMEX-1.0.8-beta.15.nro","notes":"1.0.8 beta15：四端共用高分辨率背景下载和缓存，低清素材不强制放大；播放器保持原样","sha256":"b16f54eddc45f2e314732bbae3e1c25434af283be8be87a27560113183968cc0"},
+{"version":"1.0.8-beta.14","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.14/ANIMEX-1.0.8-beta.14.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.14/ANIMEX-1.0.8-beta.14.nro","notes":"1.0.8 beta14：新增同作品高清横版原图来源、实际尺寸日志；保留 beta13 其他功能","sha256":"e31b013119a16c926a3630ebb02470472bb51e516ac6b8be5010bc5f784bb235"},
+{"version":"1.0.8-beta.13","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.13/ANIMEX-1.0.8-beta.13.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.13/ANIMEX-1.0.8-beta.13.nro","notes":"1.0.8 beta13：Otage 高清壁纸源、原生画面锐化与安全回退；其余功能保持 beta12","sha256":"3ac6d1839557d58b7110a8ddb42b934be35c2b764df77d562ab8a962ed78a0cd"},
+{"version":"1.0.8-beta.12","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.12/ANIMEX-1.0.8-beta.12.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.12/ANIMEX-1.0.8-beta.12.nro","notes":"1.0.8 beta12：Otage 选集全屏背景、公开搜索、分类切换与在线更新修复整合测试版","sha256":"ca99b61fabcd7ed9b9b22e7844baed4d96f7378aef4c8c1be8d32e3b4f4981c6"},
+{"version":"1.0.8-beta.11","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.11/ANIMEX-1.0.8-beta.11.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.11/ANIMEX-1.0.8-beta.11.nro","notes":"1.0.8 beta11：Otage 全屏高清背景、官方搜索接口及快速分类切换；保留 beta10 在线更新修复","sha256":"43d2420b5769b61b670c8116603fb5f4012645082e57078e48bba32989d15a18"},
+{"version":"1.0.8-beta.10","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.10/ANIMEX-1.0.8-beta.10.nro","download_url_cn":"","download_url_backup":"https://ghproxy.net/https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.10/ANIMEX-1.0.8-beta.10.nro","notes":"1.0.8 beta10：国际在线更新启用 SHA256 校验的备用线路、失败诊断；视频源与 UI 不变","sha256":"657832a5f20e3bf0d6a041953bf069ebc0b451c44f106026b06d3359be802c29"},
+{"version":"1.0.8-beta.9","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.9/ANIMEX-1.0.8-beta.9.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta9：Otage 严格匹配高清横版背景，原站低清封面不再暴力放大；不修改播放器","sha256":"275d0926cdb688ad9d5be018f9124c462cb8be2d2ae4a4f4b810547d05df927f"},
+{"version":"1.0.8-beta.8","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.8/ANIMEX-1.0.8-beta.8.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta8：修复 Switch 原生 1280x670 背景一次渲染、改善低清拉伸，不影响其他端口","sha256":"42e1ec1fb1a3cb32673c447ff6d4d0e9bdd2f4f65a1f1a8c543627aab40f7ab8"},
+{"version":"1.0.8-beta.7","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.7/ANIMEX-1.0.8-beta.7.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta7：修复 Otage 集数和简介、精准搜索、快速分类切换与封面画质","sha256":"54dffdcd0d8bf898a397efe41c85d0b2326a1f47510e6bad2fe13e45aa54b1cd"},
+{"version":"1.0.8-beta.6","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.6/ANIMEX-1.0.8-beta.6.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta6：Otage 官网分类、线路选择与后台高清背景；播放逻辑保留","sha256":"9362a11bf3b41c76024231cd231b266bc0c155651fed80a355ab42c358e1b31f"},
+{"version":"1.0.8-beta.5","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.5/ANIMEX-1.0.8-beta.5.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta5：删除 Lanerc，新增 Otage 动漫分类、选集及公开播放页解析；真机播放待验证","sha256":"9189e7afc36c7d772731d3de0131f6a367633908f16fc82cff0250ac39dcac13"},
+{"version":"1.0.8-beta.4","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.4/ANIMEX-1.0.8-beta.4.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta4：移除 Ofan；Lanerc 线路标签、公开媒体预检与错误提示","sha256":"2d876c41293584f7ebd96655ac476e315a1d36f66cc5dd0566bceffe6d9f69c0"},
+{"version":"1.0.8-beta.3","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.3/ANIMEX-1.0.8-beta.3.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta3：Lanerc POST 与选集修复；Omofuna 目录和选集解析修复","sha256":"47cbf521f63acb31078de0d9f8a0d54b476216bca99a4b52a167d553379f2c27"},
+{"version":"1.0.8-beta.2","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.2/ANIMEX-1.0.8-beta.2.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta2：在线更新后自动创建 Omofuna 与 Lanerc 外置源 CFG；保留用户已有配置","sha256":"a9064089b8150bcc166e0bd4b9b026374697bf576e390ccddb1d4c833289ae6b"},
+{"version":"1.0.8-beta.1","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.8-beta.1/ANIMEX-1.0.8-beta.1.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.8 beta1：Omofuna 目录与选集；Lanerc 测试源","sha256":"cb70501108136c9b40bf695030abda065796793347eae4ac159de112431e1cea"},
+{"version":"1.0.7","channel":"stable","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7/ANIMEX-1.0.7.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 正式版 · 已从 beta23 转正。此条目用于 beta 用户直接升级 Stable；安装完成后自动切换到正式版。","sha256":"5f1021fce75c6380ac061dbf6620de39edb964ee092c5b755d4bd7cb6b314771"},
+{"version":"1.0.7-beta.23","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.23/ANIMEX-1.0.7-beta23.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta23：移除在线动漫2(agekk)，旧配置隐藏且不删除SD文件；原在线动漫及成人端不变；保留beta21的白色主题70%灰框。","sha256":"8b3da032663f68372ff4d1b72ed43a120234aff0329b40fa96a7e3113ad09ad3"},
+{"version":"1.0.7-beta.22","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.22/ANIMEX-1.0.7-beta22.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta22：新增独立在线动漫2(agekk)六大分类及详情选集网页解析；成人端、播放器和 UI 保持 beta21；在线搜索和播放仍待 Switch 实机验证","sha256":"21ffa7b2cb98711a0f5866b3a4219f95863870c0b9ab9cc58f6f214c4091fc76"},
+{"version":"1.0.7-beta.21","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.21/ANIMEX-1.0.7-beta21.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta21：白色主题简介、集数和封面框直接使用灰色填充（RGB 102/106/112），不透明度70%，白字边框不变；深色主题及其他功能原样保留；实机待确认","sha256":"40d918bd0aeb503a5d9c179d9d6cec7215f7251c955d85ebb9079fbe1a884459"},
+{"version":"1.0.7-beta.20","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.20/ANIMEX-1.0.7-beta20.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta20：白色模式三个框统一RGB 186/188/190、96%填充、轻微磨砂、白色文字；深色模式保持原版不动；电影端既有功能不变；实机待验证","sha256":"96ea92ed2eca2fd22ab8ea0e0b7fbc6f2a373c69defae59e29dbe12827f3cf51"},
+{"version":"1.0.7-beta.19","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.19/ANIMEX-1.0.7-beta19.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta19：深色主题完整保持 beta18；白色主题三个框使用参考图中灰色圆角磨砂与白色文字；保留既有电影端搜索及网络修复；实机待验证","sha256":"b2374981fe07e9190dfd8c0ba037bdd1c3637bafe0068e8ef22283ac90ac3664"},
+{"version":"1.0.7-beta.18","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.18/ANIMEX-1.0.7-beta18.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta18：深色主题简介、集数、封面框恢复原版深蓝样式；白色模式仅保留淡灰微透明磨砂；保留绝命毒师前四季和蜡笔小新前三季精准搜索及电影端网络报错修复；实机待验证","sha256":"eca9595cdf3e06071d7a9b43dd3a0250119a4b1a481ac9f056e8247239f94d93"},
+{"version":"1.0.7-beta.17","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.17/ANIMEX-1.0.7-beta17.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta17：修复深浅主题下选集、简介、封面外框的灰色磨砂填充与文字对比；电影端增加绝命毒师/蜡笔小新前三季精准分季搜索，按上游真实条目匹配，保留既有网络报错修正；实机待验证","sha256":"64eccbe89b08beeedc6600702326c8d8f6c6a3add1c9d3a1639fd7f6d8373a56"},
+{"version":"1.0.7-beta.16","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.16/ANIMEX-1.0.7-beta16.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta16：白色主题简介、选集、封面外框改为淡灰微透明磨砂；电影端修复HTTP No error误报并保留二次解析失败原因；不改其他端播放器，三部缺封面影片的上游可用性仍需实机验证","sha256":"0522e0948b439647b91fa649b84ec14b10b44ac2421681de86ee9223e3c90e92"},
+{"version":"1.0.7-beta.15","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.15/ANIMEX-1.0.7-beta15.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta15：移除播放器画质切换，白色主题选集及简介框改为半透明模糊磨砂，保留视频自动选流、播放与快进、固定 A/B/X/L 按钮；实机待验证","sha256":"9111b4c1dff44f9744bf82c437338ba45dce4bf1e7be2ddc4d233c35d4db18c5"},
+{"version":"1.0.7-beta.14","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.14/ANIMEX-1.0.7-beta14.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta14：白色模式下封面外框、简介框、集数框调整为淡灰色并提高文字对比；保留原封面、圆形抗锯齿、固定 A/B/X/L 按钮及播放器逻辑，实机待验证","sha256":"e19b12a3532796ac5afba07a58a274936b542142159b7f1db082f79d6591ce89"},
+{"version":"1.0.7-beta.13","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.13/ANIMEX-1.0.7-beta13.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta13：优化圆形按钮/环形图标绘制性能，并与 beta12 逐像素回归比对；保留固定手柄按钮颜色与白底选集文字，封面和播放器不变；实机待验证","sha256":"8b00185b540d6c400166c032d52646265523365e9b3d800a86b1fb9ac11d0751"},
+{"version":"1.0.7-beta.12","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.12/ANIMEX-1.0.7-beta12.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta12：圆形按钮抗锯齿、固定 A/B/X/L 颜色、白底选集页简介及集数深色文字；保留 beta11 单双击主题记忆，封面/播放器不变；实机待验证","sha256":"1fee3ca8b49a79c2bed90211422a01509808c2ca4d48ffce7f3a3788d198a177"},
+{"version":"1.0.7-beta.11","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.11/ANIMEX-1.0.7-beta11.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta11：删除额外配色UI；右上『服务正常』单击换强调色、快速双击深蓝/白底切换，分别保存。保留封面与播放器逻辑；Switch实机待验证","sha256":"377f5f5af8724c60dfe3e2b3bb51878f779b14de97740d937ac9e2b5cc027a2b"},
+{"version":"1.0.7-beta.10","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.10/ANIMEX-1.0.7-beta10.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta10：八种完整界面主题，触摸服务圆点或 R3 切换并保存；首页、搜索、选集、筛选、公告和前端统一换色。封面与播放器不变，实机待验证","sha256":"a6d0f93820d81503f7d85d359b1e5b48dc7fb502495c856c23c0cef58b89098d"},
+{"version":"1.0.7-beta.9","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.9/ANIMEX-1.0.7-beta9.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta9：前端/设置/首页/搜索/筛选/选集/公告共用颜色圆点，点击即换色且保留记忆；播放器延续 beta8，实机待验证","sha256":"3a1937fd39d0656c5c04ee7aa7d5b2b1872b7af2a7c8bcdc974169f34cdd5b89"},
+{"version":"1.0.7-beta.8","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.8/ANIMEX-1.0.7-beta8.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta8：播放器右上角新增真实 HLS 720p / 1080p 画质选择。仅双清晰度线路可切换，保留当前集及进度；继承 beta7 的在线动漫2/刷新提示移除、稳定性与电影端优化。掌机仍输出720p，Switch实机待验证。","sha256":"055d26737d1d0af9647d4cbd6c29d69afe94293cb70819978c3bc09b54e2921f"},
+{"version":"1.0.7-beta.7","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.7/ANIMEX-1.0.7-beta7.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta7：移除刷新提示 UI 与在线动漫2，优化后台任务取消稳定性；电影端新增六季源站搜索快捷入口，封面与播放器逻辑不变；实机待验证","sha256":"2ce53bac4c5de68d7613b36cce890084e242224909cf1c799cf2455280dc2585"},
+{"version":"1.0.7-beta.6","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.6/ANIMEX-1.0.7-beta6.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta6：在线动漫2适配 cn.agekkkk.com，优化首页推荐稳定性及首次显示速度，新增紫色 Y 换一批 UI；Switch 实机待验证","sha256":"322d0922a055264703d8cedd3bd8905f716fd29d7b7321695160bfa6b8ee5e6f"},
+{"version":"1.0.7-beta.5","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.5/ANIMEX-1.0.7-beta5.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta5：修复选集背景放大马赛克，双线性平滑与柔化、增强文字对比；Switch 实机待验证","sha256":"17dd6e45d31610bf8c3ba9bb1dae6293ebd1b2111e2db7611b89df5e429f1cd5"},
+{"version":"1.0.7-beta.4","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.4/ANIMEX-1.0.7-beta4.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta4：修复 beta3 在 Switch 上选集页背景仍为黑色的问题；Switch 实机待验证","sha256":"a4316b2e31bb2e836b4adc5756d1834607eba080cba0c29ced25eda07ff3e4ce"},
+{"version":"1.0.7-beta.3","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.3/ANIMEX-1.0.7-beta3.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta3：选集页封面动态背景、简介与六列选集按效果图布局；Switch 实机待验证","sha256":"297adaf7f505ad4619fe556e72ff8f1728afd1a9c5611b0db3584756b46f5f6c"},
+{"version":"1.0.7-beta.2","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.2/ANIMEX-1.0.7-beta2.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta2：作品选集动态封面背景与在线动漫2；需 Switch 实机验证","sha256":"ca9fc5f662e1d628293e8ac708844f090b81c8f132ffec07db91642b4b9be4c5"},
+{"version":"1.0.7-beta.1","channel":"beta","download_url":"https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.0.7-beta.1/ANIMEX-1.0.7-beta1.nro","download_url_cn":"","download_url_backup":"","notes":"1.0.7 beta1：作品选集动态封面背景与在线动漫2；需 Switch 实机验证","sha256":"54296bf655eb15cf39d6e70fe779eea7d9e24da2485da30ab3350c80551ec1c8"}
 ]
