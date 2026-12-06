@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.13",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.13/ANIMEX-1.1.3-beta.13.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta13：基于 Beta 11 新增软件内播放器引擎选择，按 A 切换，按 + 退出后重新启动，无需 ZL+ZR；异常退出自动恢复稳定播放器；新引擎仅支持完整应用模式和直连，待实机验证。",
+    "sha256": "1eb42722656e34d8c5f5abb5103bb922a0c3bfc720e4ff87d6efc2df6cd3a58c"
+  },
+  {
     "version": "1.1.3-beta.11",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.11/ANIMEX-1.1.3-beta.11.nro",
