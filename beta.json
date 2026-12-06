@@ -6,7 +6,7 @@
     "download_url_cn": "",
     "download_url_backup": "",
     "notes": "1.1.3 beta24：基于 Beta23：首页下滑收起左侧磨砂栏、上滑展开，跟手滑动与缓动吸附，封面区域自动扩展且不改变封面尺寸，避免滑动误触视频；主标题、光调与播放器不变，待实机验证。",
-    "sha256": "90ffe4d100e34881fcea047e38cca07f6d6ccbc33baf9293bdb8e9a4685b799a"
+    "sha256": "3211bf3d08117f7780fc67479dfaea370922cd90b4f76b0bf49aea209bf60795"
   },
   {
     "version": "1.1.3-beta.23",
