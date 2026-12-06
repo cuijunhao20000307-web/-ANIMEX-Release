@@ -6,7 +6,7 @@
     "download_url_cn": "",
     "download_url_backup": "",
     "notes": "1.1.3 beta26：副栏六图标重绘并左移，删除选中竖条，左右拖动与上下滑动伸缩，分类上移且保留页码，按钮和搜索圆角抗锯齿，分隔灯条与选择框光调同步；保留60/30FPS自适应，实机待验证。",
-    "sha256": "dc26eb05d7c14692e08778ccbc9aab298744dbf26d0874020b301270c969095c"
+    "sha256": "f6c99a6dc0cc9dc91864108749592f43cdab9bdd9573a0bdec40c9336cde75a4"
   },
   {
     "version": "1.1.3-beta.25",
