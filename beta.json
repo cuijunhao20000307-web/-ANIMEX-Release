@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.18",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.18/ANIMEX-1.1.3-beta.18.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta18：基于 Beta 17 修复锁屏：锁头两秒自动隐藏，轻触唤出解锁按钮，避免隐藏按钮误触；保留封面优化和播放器其他功能，待实机验证。",
+    "sha256": "6ce07eed6e44649e325d287b487764d5673a78f1371c123bf4edabf288184c4c"
+  },
+  {
     "version": "1.1.3-beta.17",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.17/ANIMEX-1.1.3-beta.17.nro",
