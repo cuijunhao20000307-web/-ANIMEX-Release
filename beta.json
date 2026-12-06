@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.10",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.10/ANIMEX-1.1.3-beta.10.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta10：保留 Beta 9 稳定播放器及字体修复；完整应用模式启动时按住 ZL+ZR 可试用 libmpv 常驻 OpenGL、断点续播和轻量缩放，实机硬解及稳定性待验证；实验模式暂仅支持直连。",
+    "sha256": "8b79deca12741ba9d04c8a57490deeb8a27594391a3aa92e6d36edc98fc438c7"
+  },
+  {
     "version": "1.1.3-beta.9",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.9/ANIMEX-1.1.3-beta.9.nro",
