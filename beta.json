@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.27",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.27/ANIMEX-1.1.3-beta.27.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta27：支持手柄从最左列进入副栏并自动展开，保留触控伸缩；移除主页底部分隔线；双引擎锁屏后中央圆形锁头点击解锁，保留 Minus 解锁。实机待验证。",
+    "sha256": "965c0b984e922c24b262196d1749d4c26b8c2c96efa3b01c2b71047048961da0"
+  },
+  {
     "version": "1.1.3-beta.26",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.26/ANIMEX-1.1.3-beta.26.nro",
