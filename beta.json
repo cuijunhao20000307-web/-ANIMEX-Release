@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.28",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.28/ANIMEX-1.1.3-beta.28.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta28：基于 Beta27，移除分类下方搜索结果关键词提示，保留右侧页码、作品数量及搜索功能。实机待验证。",
+    "sha256": "582287354b25c4da4b922a595310a2fae8ba79c1ed77fe7fbad77477ee7dc833"
+  },
+  {
     "version": "1.1.3-beta.27",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.27/ANIMEX-1.1.3-beta.27.nro",
