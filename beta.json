@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.11",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.11/ANIMEX-1.1.3-beta.11.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta11：新增 libmpv 异常退出保护、OpenGL 启动预检及快进首帧耗时记录；正常启动仍走稳定播放器，完整应用模式按住 ZL+ZR 试用新引擎，异常后正常启动一次可重新启用；实验模式暂仅支持直连，待真机验证。",
+    "sha256": "c409587eb52fbac0c9b83762aa1182a28c1a22392729c7ea51e1243ede83d34b"
+  },
+  {
     "version": "1.1.3-beta.10",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.10/ANIMEX-1.1.3-beta.10.nro",
