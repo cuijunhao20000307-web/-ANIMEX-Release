@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.29",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.29/ANIMEX-1.1.3-beta.29.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta29：副栏点击动画与底部时钟，滑动隐藏15秒后恢复，图标修正，筛选间距，删除目录数量与副栏提示，双引擎锁屏1秒隐藏。实机待验证。",
+    "sha256": "588dccab0abe8339a9ac591144c03eacc7d96c6baeb16f939f351607d28adb9e"
+  },
+  {
     "version": "1.1.3-beta.28",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.28/ANIMEX-1.1.3-beta.28.nro",
