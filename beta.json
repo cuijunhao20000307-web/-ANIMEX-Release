@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.25",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.25/ANIMEX-1.1.3-beta.25.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta25：触屏封面连续上下滚动、惯性滑动、固定顶栏与侧栏、复用已绘制封面、目标60FPS并在持续掉帧时切换30FPS；副屏伸缩保留，实机待验证。",
+    "sha256": "d10a202882640d53d444c8d2a4ebc8523e2c142c74024f46d66e01817f4d0c8b"
+  },
+  {
     "version": "1.1.3-beta.24",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.24/ANIMEX-1.1.3-beta.24.nro",
