@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.12",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.12/ANIMEX-1.1.3-beta.12.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta12：修复版本列表获取兼容性：增加 GitHub 官方 API 备用线路、HTTP/1.1、IPv4 重试及错误日志，支持触摸切换通道；保留代理配置及 TLS 验证，实机待验证。",
+    "sha256": "7013b1b07019c85416a6ff6d6071f947cce4f92fa5843f8b4f21822184849738"
+  },
+  {
     "version": "1.1.3-beta.11",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.11/ANIMEX-1.1.3-beta.11.nro",
