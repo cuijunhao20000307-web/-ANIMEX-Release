@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.20",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.20/ANIMEX-1.1.3-beta.20.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta20：移除在线动漫2（Otage）端口，原选择自动切换回在线动漫；保留用户 SD 配置与记录，并包含 Beta19 离线封面加速及同色动态缓冲圈，待实机验证。",
+    "sha256": "fa64c2ba17c7a52b2c4c3db4c24d311e240d2ac49ecbac6d9a521257c5cc7980"
+  },
+  {
     "version": "1.1.3-beta.19",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.19/ANIMEX-1.1.3-beta.19.nro",
