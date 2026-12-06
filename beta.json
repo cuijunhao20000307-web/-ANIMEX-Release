@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.22",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.22/ANIMEX-1.1.3-beta.22.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta22：仅 libmpv / OpenGL 引擎启用详情和搜索提速、音量亮度局部纹理更新及锁头隐藏修复；稳定播放器恢复 Beta20 原代码，保留封面优化，待实机验证。",
+    "sha256": "62435d6952ddf2984a7d84d2e7699e3c1d480b90725578dcd40674a089ca5c0c"
+  },
+  {
     "version": "1.1.3-beta.21",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.21/ANIMEX-1.1.3-beta.21.nro",
