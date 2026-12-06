@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.24",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.24/ANIMEX-1.1.3-beta.24.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta24：基于 Beta23：首页下滑收起左侧磨砂栏、上滑展开，跟手滑动与缓动吸附，封面区域自动扩展且不改变封面尺寸，避免滑动误触视频；主标题、光调与播放器不变，待实机验证。",
+    "sha256": "143b1049a4628f300306f63fdc1f64c917b2d37f6478a805734c9c2131545ee0"
+  },
+  {
     "version": "1.1.3-beta.23",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.23/ANIMEX-1.1.3-beta.23.nro",
