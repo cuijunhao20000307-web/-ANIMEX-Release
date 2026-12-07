@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.47",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.47/ANIMEX-1.1.3-beta.47.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta47：首页封面并发与线程优先级优化，缓冲动画30Hz，触控滚动保持60Hz目标；Beta更新独立初始化、官方API补查及防误降级；保留Beta46智能加速。实机待验证。",
+    "sha256": "7e04f3e6f8c573b5166c6a4b06985a998b97176cce3bf72cf8f26d5d0860317e"
+  },
+  {
     "version": "1.1.3-beta.46",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.46/ANIMEX-1.1.3-beta.46.nro",
