@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.39",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.39/ANIMEX-1.1.3-beta.39.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta39：修复端口设置左右箭头光调不同步，选中播放源、网络代理、网络模式、地区模式、在线更新时双箭头同步主题色。保留Beta38副栏、YOMI底图及液态玻璃效果。实机待验证。",
+    "sha256": "4cf86d2a059d4346c85b6d9930cf2a0a488c1913a2a09c9b5c6652c70e2c5166"
+  },
+  {
     "version": "1.1.3-beta.38",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.38/ANIMEX-1.1.3-beta.38.nro",
