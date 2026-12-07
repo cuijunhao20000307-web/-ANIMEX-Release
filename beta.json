@@ -5,7 +5,7 @@
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.38/ANIMEX-1.1.3-beta.38.nro",
     "download_url_cn": "",
     "download_url_backup": "",
-    "notes": "1.1.3 beta38：首页图标与主标题对齐，记录收藏设置上移，新增一键循环切换播放端口，保留Wi-Fi电量时间与YOMI磨砂和玻璃效果。实机待验证。",
+    "notes": "1.1.3 beta38：恢复YOMI磨砂底图，保留液态玻璃效果；首页图标与主标题对齐，记录、收藏、设置上移，新增一键循环切换播放端口；Wi-Fi、电量及时间位置不变。实机待验证。",
     "sha256": "166aca168614e9babdeac17693114e53a8dcfb592c71e29eff813faea461e080"
   },
   {
