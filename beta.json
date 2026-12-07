@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.35",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.35/ANIMEX-1.1.3-beta.35.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta35：四个界面统一参考图的透明折射玻璃，圆角边缘背景弯曲与RGB色散、细反光，保留YOMI背景与布局操作。实机效果及帧率待验证。",
+    "sha256": "bb71157f3f70155a54bee7077e8f6221cc436ffd9e7b35b881fcddf24afaebc6"
+  },
+  {
     "version": "1.1.3-beta.34",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.34/ANIMEX-1.1.3-beta.34.nro",
