@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.45",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.45/ANIMEX-1.1.3-beta.45.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta45：动漫端格式识别失败时一次兼容探测（2MiB/2秒），失败后刷新同集地址或切换同集备用线路；正常视频仍快速探测，继承Beta44常驻核心。实机待验证。",
+    "sha256": "79f98fa4ca88134948444d64b81a8c7cf82743c842e74d190977a0ba5d3eb485"
+  },
+  {
     "version": "1.1.3-beta.44",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.44/ANIMEX-1.1.3-beta.44.nro",
