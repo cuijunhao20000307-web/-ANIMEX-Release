@@ -1,8 +1,8 @@
 {
-  "version": "1.1.2",
+  "version": "2.0.0",
   "channel": "stable",
-  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.2/ANIMEX-1.1.2.nro",
+  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.0/ANIMEX-2.0.0.nro",
   "download_url_cn": "",
   "download_url_backup": "",
-  "sha256": "7fb4401be92efe31b3c241cbe4d0bb731a83d24fbc38a0e1048f3ea0215802e3"
+  "sha256": "d871f9b986830adee421166036ec43afaf1b52cedae0f3c5b363b7681c6c9abe"
 }
