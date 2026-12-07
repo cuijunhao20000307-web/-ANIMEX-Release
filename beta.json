@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.36",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.36/ANIMEX-1.1.3-beta.36.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta36：移除固定彩色描边，提高透明度、扩大折射区域，使用更清晰的封面光学底图与真实RGB采样色散，主页磨砂不变。实机待验证。",
+    "sha256": "5291e003df0bd4fd430d740004ad25e2fb0adb0cd5d89453357186ba2f61f2de"
+  },
+  {
     "version": "1.1.3-beta.35",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.35/ANIMEX-1.1.3-beta.35.nro",
