@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.48",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.48/ANIMEX-1.1.3-beta.48.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta48：恢复Beta46封面线程优先级及并发策略，修复Beta47封面全部丢失回归；保留更新修复及缓冲动画30Hz限制，实机待验证。",
+    "sha256": "c64b9454272330c1e57ab0c3ddba8e01c360e3972166f31102954410c4c486e1"
+  },
+  {
     "version": "1.1.3-beta.47",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.47/ANIMEX-1.1.3-beta.47.nro",
