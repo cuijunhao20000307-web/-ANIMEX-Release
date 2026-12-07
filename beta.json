@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.42",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.42/ANIMEX-1.1.3-beta.42.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta42：取消主标题进入设置热区，修复首页图标误进端口；播放前暂停而非同步销毁封面线程，观看记录延后写盘，封面DNS/TLS共享及可见缓存并行；libmpv正常网络探测0.4秒，保留弱网设置。继承Beta41 UI，实机测速与音轨待验证。",
+    "sha256": "3d7d79961345bbcdfbca7b55bf85e5716165f551c8c847523eec31414a9652b1"
+  },
+  {
     "version": "1.1.3-beta.41",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.41/ANIMEX-1.1.3-beta.41.nro",
