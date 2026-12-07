@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.43",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.43/ANIMEX-1.1.3-beta.43.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta43：副栏长按圆形折射玻璃提示、滑动选择、松手确认；电影动漫详情页后台获取同一封面高清原图，保持原背景裁切与模糊遮罩不变。实机待验证。",
+    "sha256": "176f76041c52a198b9f99bb36f10acaa02416dec927ffd6f92a46971be128132"
+  },
+  {
     "version": "1.1.3-beta.42",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.42/ANIMEX-1.1.3-beta.42.nro",
