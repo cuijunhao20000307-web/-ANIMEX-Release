@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.1.3-beta.34",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.34/ANIMEX-1.1.3-beta.34.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "1.1.3 beta34：继承公告与端口设置YOMI磨砂，双引擎启动等待中文字体并重试，删除乱码问号，正常重启自动进入上次片源，保留启动与播放崩溃回退。实机待验证。",
+    "sha256": "8b6474fe7800c5c3f805d099dfe4ad8b76dc7bfe889943390eb5c49f81048e12"
+  },
+  {
     "version": "1.1.3-beta.33",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.33/ANIMEX-1.1.3-beta.33.nro",
