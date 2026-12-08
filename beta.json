@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.1-beta.2",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1-beta.2/ANIMEX-2.0.1-beta.2.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.1 beta2：修复Switch证书内存加载不兼容，改为PEM文件加载、保留SSL安全验证；双引擎和界面不变。实机待验证。",
+    "sha256": "4946ddc3d22aa53305faae3e779d52519164765d94ed83311f7df9942ae70740"
+  },
+  {
     "version": "2.0.1-beta.1",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1-beta.1/ANIMEX-2.0.1-beta.1.nro",
