@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.1-beta.1",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1-beta.1/ANIMEX-2.0.1-beta.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.1 beta1：电影端内置可信CA证书、保留SSL验证及错误诊断；双引擎和界面不变。实机待验证。",
+    "sha256": "2f696931d300ed93b28e22bbaeac125ca781e81d26b320034098ccd7713f4da6"
+  },
+  {
     "version": "1.1.3-beta.49",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/1.1.3-beta.49/ANIMEX-1.1.3-beta.49.nro",
