@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.1-beta.3",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1-beta.3/ANIMEX-2.0.1-beta.3.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.1 beta3：电影端DNS缓存刷新、TLS失败诊断、选集错误保留及减少无效重试，保留SSL安全验证；双引擎和界面不变。实机待验证。",
+    "sha256": "4ea4715600a269fb9d1531544fa8a4141eb1235cc10e97544cc85c3d7b496dab"
+  },
+  {
     "version": "2.0.1-beta.2",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1-beta.2/ANIMEX-2.0.1-beta.2.nro",
