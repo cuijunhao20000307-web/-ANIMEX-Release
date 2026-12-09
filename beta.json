@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.1",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.1/ANIMEX-2.0.2-beta.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 1：淡色主题清透玻璃，减轻边缘暗影，细化折射和高光；保留原有双引擎、网络和深色主题。",
+    "sha256": "9a6ba7e9ff449b1129c320a89deb9a0c1783f59fb1382c57da092de5ef0be64e"
+  },
+  {
     "version": "2.0.1-beta.3",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1-beta.3/ANIMEX-2.0.1-beta.3.nro",
