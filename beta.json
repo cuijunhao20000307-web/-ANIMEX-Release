@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.11",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.11/ANIMEX-2.0.2-beta.11.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 11：中性灰玻璃、纯黑白色无框缓冲、独立手势反馈、左右双击10秒与中央双击暂停/播放、媒体格式与首帧超时诊断。",
+    "sha256": "c395b0e7b0d9af0088b2ac93b632104218a9f9aeaac8217fb560e032099e9fdc"
+  },
+  {
     "version": "2.0.2-beta.10",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.10/ANIMEX-2.0.2-beta.10.nro",
