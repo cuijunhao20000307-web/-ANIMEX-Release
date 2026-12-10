@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.4",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.4/ANIMEX-2.0.2-beta.4.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 4：Dock 液态伸缩、高透玻璃前景、删除首页搜索状态提示；保留 YOMI 背景、高清详情海报与双引擎。",
+    "sha256": "8c29130f58b74f03a9f5707cd28ea65e8678b0fe3be92159faef3f3145c23a2d"
+  },
+  {
     "version": "2.0.2-beta.3",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.3/ANIMEX-2.0.2-beta.3.nro",
