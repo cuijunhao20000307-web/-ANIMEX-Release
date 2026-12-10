@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.2",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.2/ANIMEX-2.0.2-beta.2.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 2：按六张参考图调整首页 Dock、设置、详情、搜索、筛选及公告布局；保留原有片源与双引擎。",
+    "sha256": "0ba716c244f2a272ab0b81d6e89aeffd5b3572bf345526c67b18a8d553566a2c"
+  },
+  {
     "version": "2.0.2-beta.1",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.1/ANIMEX-2.0.2-beta.1.nro",
