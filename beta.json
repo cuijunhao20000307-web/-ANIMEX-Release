@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.6",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.6/ANIMEX-2.0.2-beta.6.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 6：单色玻璃对比度、搜索光条加载、Dock 状态图标下移及居中收起光条、选集直接进入缓冲界面；保留 Re:Zero 搜索修复。",
+    "sha256": "92350fa77cef51bff83811fa2f94bfd83f03c3e92d5da313f367e4af441145fb"
+  },
+  {
     "version": "2.0.2-beta.5",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.5/ANIMEX-2.0.2-beta.5.nro",
