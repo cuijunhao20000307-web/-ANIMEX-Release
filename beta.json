@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.5",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.5/ANIMEX-2.0.2-beta.5.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 5：修复动漫端 Re:从零搜索别名，简繁体及冒号兼容；保留 Beta 4 界面。",
+    "sha256": "893b48325a1856cdf141f68dbcdc3c2e8cfb9da1a8980f29b62b116734c12699"
+  },
+  {
     "version": "2.0.2-beta.4",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.4/ANIMEX-2.0.2-beta.4.nro",
