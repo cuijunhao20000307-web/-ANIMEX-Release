@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.3",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.3/ANIMEX-2.0.2-beta.3.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 3：详情页优先显示高清海报，原图加载与选集并行，内存下载和一次性双线性缩放；保留 Beta 2 排版和播放器。",
+    "sha256": "080fcfee2fed9880732197bc642036290490489f2d3775c03099bfd3791bda3c"
+  },
+  {
     "version": "2.0.2-beta.2",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.2/ANIMEX-2.0.2-beta.2.nro",
