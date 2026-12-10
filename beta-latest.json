@@ -1,9 +1,9 @@
 {
-  "version": "2.0.1-beta.3",
+  "version": "2.0.2-beta.10",
   "channel": "beta",
-  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1-beta.3/ANIMEX-2.0.1-beta.3.nro",
+  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.10/ANIMEX-2.0.2-beta.10.nro",
   "download_url_cn": "",
   "download_url_backup": "",
-  "notes": "2.0.1 beta3：电影端DNS缓存刷新、TLS失败诊断、选集错误保留及减少无效重试，保留SSL安全验证；双引擎和界面不变。实机待验证。",
-  "sha256": "4ea4715600a269fb9d1531544fa8a4141eb1235cc10e97544cc85c3d7b496dab"
+  "notes": "2.0.2 Beta 10：修复锁屏控件GPU回归失败；右上锁头1秒隐藏，触屏唤出；保留PDF精确布局、双引擎及白色缓冲；修正隐藏控件误触。",
+  "sha256": "e571d99ddd88e8c21a07bda4ba99256d668dd36a18fee832e3e917638ac538a6"
 }
