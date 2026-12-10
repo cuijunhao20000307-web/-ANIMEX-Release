@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.12",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.12/ANIMEX-2.0.2-beta.12.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 12：白色缓冲圈抗锯齿、纯黑开场恢复文字、快进后退无提示词、API与视频检测状态区分、引擎名称和通用错误诊断修正。",
+    "sha256": "07e9bec25daf618e5ae8ee338848cf393b17547e552793d2aa97bb23d6cd358d"
+  },
+  {
     "version": "2.0.2-beta.11",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.11/ANIMEX-2.0.2-beta.11.nro",
