@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.2-beta.8",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.8/ANIMEX-2.0.2-beta.8.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "2.0.2 Beta 8：固定白色 Dock 收起条、播放器双胶囊布局和真实选集面板、虚化缓冲卡片、连续滚动封面生成限额和预加载复用。",
+    "sha256": "f7e5d0a235064e2f84192635832ed0ad66426b25ca43701c83ffc80db4e82710"
+  },
+  {
     "version": "2.0.2-beta.7",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.2-beta.7/ANIMEX-2.0.2-beta.7.nro",
