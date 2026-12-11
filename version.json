@@ -1,9 +1,8 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.4",
   "channel": "stable",
-  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.1/ANIMEX-2.0.1.nro",
+  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.4/ANIMEX-2.0.4.nro",
   "download_url_cn": "",
   "download_url_backup": "",
-  "notes": "2.0.1 正式版：电影端 TLS 修复，封面加载与下滑优化，双引擎保留。",
-  "sha256": "0df994e5f2b0c992bef40ec5ebb7a3abfd37899df1cc23d0d8a3c72343c8fcdc"
+  "sha256": "0ae98c09254071151c32a388a119b5ba0a763239c5be6104a002616e1f371558"
 }
