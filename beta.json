@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.7-beta.1",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.7-beta.1/ANIMEX-2.0.7-beta.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "Beta test build",
+    "sha256": "4395544c244994e3f6d580a441cd1ffa0d40b9422d058e1843851344d6357768"
+  },
+  {
     "version": "2.0.6-beta.8",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.6-beta.8/ANIMEX-2.0.6-beta.8.nro",
