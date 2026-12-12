@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.8-beta.1",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.8-beta.1/ANIMEX-2.0.8-beta.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "notes": "收藏与播放器按钮动画，快退和快进跟随进度条显隐",
+    "sha256": "12a6a07fc5581d6d9e3d680e34b892a445348fdd6f98c77ae0d8b73395b6af86"
+  },
+  {
     "version": "2.0.7-beta.1",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.7-beta.1/ANIMEX-2.0.7-beta.1.nro",
