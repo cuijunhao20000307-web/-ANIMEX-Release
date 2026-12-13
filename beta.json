@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.2",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.2/ANIMEX-2.1.0-beta.2.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "bda77df71bcf7622b16de85dfbdecc3f5513795bf902a90f0eba7cfcc16c9214",
+    "notes": "2.1.0 Beta2：保留硬解优化，提高双引擎音量上限，默认实际音量不变；实机待测。"
+  },
+  {
     "version": "2.1.0-beta.1",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.1/ANIMEX-2.1.0-beta.1.nro",
