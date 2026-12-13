@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.9",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.9/ANIMEX-2.1.0-beta.9.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "5b9a127cd909928b346fd42ad7b0ee4d53f5d767306c7ad62c393ea8f89e2a70",
+    "notes": "2.1.0 Beta9：订阅导入与协议识别，支持明确的 HTTP 节点导入；加密代理核心尚未实现。"
+  },
+  {
     "version": "2.1.0-beta.8",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.8/ANIMEX-2.1.0-beta.8.nro",
