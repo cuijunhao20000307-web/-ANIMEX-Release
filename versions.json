@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.3",
+    "channel": "stable",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.3/ANIMEX-2.1.3.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "1c8d1a9c97f4b0cd0ee19fe8ca5e993d9c792c919a33c894a8b3e533147965e4",
+    "notes": "2.1.3 正式版：搜索页新增三排动态海报墙，各端口独立开关并隔离封面；关闭或封面不足时使用 YOMI 磨砂。玻璃亮边稳定，选中的热门和历史标签平滑放大。"
+  },
+  {
     "version": "2.1.2",
     "channel": "stable",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.2/ANIMEX-2.1.2.nro",
