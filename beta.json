@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.16",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.16/ANIMEX-2.1.0-beta.16.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "270301db63c51ccdbda4cf7e83d90529f8d1131a7da0e8bd57baf32601501358",
+    "notes": "2.1.0 Beta16：HLS 清单使用普通 GET 检测，分别显示代理隧道与视频服务状态；保留证书验证，真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.15",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.15/ANIMEX-2.1.0-beta.15.nro",
