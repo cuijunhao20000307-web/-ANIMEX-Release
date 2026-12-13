@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.17",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.17/ANIMEX-2.1.0-beta.17.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "d80ebdb3c3b04d85164fad1177cb79c02546fa904f33769db5358d6e47add8d9",
+    "notes": "2.1.0 Beta17：正式版保留性能监控台，增加画质、整体输出帧率、出口网络与地区、手动网络设置及 VPN 节点记忆；真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.16",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.16/ANIMEX-2.1.0-beta.16.nro",
