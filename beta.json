@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.1",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.1/ANIMEX-2.1.0-beta.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "07f00962bfb0c8e3b2b3081045c439cd288a73d60a720813f15f06aa873e5906",
+    "notes": "2.1.0 Beta1：硬解尝试、解码线程配置与掉帧诊断；实机待测。"
+  },
+  {
     "version": "2.0.8-beta.1",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.8-beta.1/ANIMEX-2.0.8-beta.1.nro",
