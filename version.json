@@ -1,9 +1,9 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "channel": "stable",
-  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0/ANIMEX-2.1.0.nro",
+  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1/ANIMEX-2.1.1.nro",
   "download_url_cn": "",
   "download_url_backup": "",
-  "sha256": "6af7965a4f2281899ada37577b48fc6789df16cd001cf110b68cf095ae45f33e",
-  "notes": "2.1.0 正式版：基于 Beta31，新增三档 HD 震动与布局修复、港剧分类、电影搜索优化、封面缓存与 libmpv 核心复用优化；移除视频补帧，保留 LINKO 性能监控。真机及网页结果仍需验证。"
+  "sha256": "9ad5d2ee75ec5718bbd68a8ebf84d0c483d8c5e594d8ec815bf9d847cb7a051a",
+  "notes": "2.1.1 正式版：恢复快进与后退箭头旋转，中央10秒数字固定；优化连续定位请求合并与预读，保留双引擎及HD震动。真机效果仍需验证。"
 }
