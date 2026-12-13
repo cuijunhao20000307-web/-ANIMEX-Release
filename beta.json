@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.24",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.24/ANIMEX-2.1.0-beta.24.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "2f764703336b1df8aa453571324d483cc89c6a6d9fc1a7bedfc8d8308e414a4e",
+    "notes": "2.1.0 Beta24：播放增强页新增 libmpv 实验性60帧混合插帧及运动补帧，支持原始帧率切换、源/滤镜/输出帧率检测及负载过高尝试回退；滤镜兼容性、硬解及60帧效果需真机验证。"
+  },
+  {
     "version": "2.1.0-beta.23",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.23/ANIMEX-2.1.0-beta.23.nro",
