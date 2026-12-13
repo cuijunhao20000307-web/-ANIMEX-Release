@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.14",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.14/ANIMEX-2.1.0-beta.14.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "7f671d48fe6c3e748ac224cde2d40ccae93b9592ef2c1a73c8e54113a4335b01",
+    "notes": "2.1.0 Beta14：区分 Trojan 外层 TLS 与目标 HTTPS，增加独立备用探测及详细错误诊断；保持目标证书验证。"
+  },
+  {
     "version": "2.1.0-beta.13",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.13/ANIMEX-2.1.0-beta.13.nro",
