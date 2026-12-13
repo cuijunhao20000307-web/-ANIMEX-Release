@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.29",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.29/ANIMEX-2.1.0-beta.29.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "bd87dd6606e3f33f7665d3cd0318d33862c6bf83130844f913a3d053ea82c386",
+    "notes": "2.1.0 Beta29：优化 libmpv 停止与核心复用确认流程，监控台新增实际下载速率及前向缓存，保留港剧与三种 HD 震动响应，原始帧率优先。真机效果需验证。"
+  },
+  {
     "version": "2.1.0-beta.28",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.28/ANIMEX-2.1.0-beta.28.nro",
