@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.26",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.26/ANIMEX-2.1.0-beta.26.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "251c069cf6d9371660f7f14e9c4358c2377de461fedc006d4792809ac56b323e",
+    "notes": "2.1.0 Beta26：新增 libmpv 原生时间域平滑与 OpenGL 双纹理 GPU 混合实验模式，默认原始帧率，增加实际输出帧间隔、显示同步与音画偏差检测，异常时尝试回退；不使用 CPU 插帧，需真机验证。"
+  },
+  {
     "version": "2.1.0-beta.25",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.25/ANIMEX-2.1.0-beta.25.nro",
