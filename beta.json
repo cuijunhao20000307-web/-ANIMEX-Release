@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.27",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.27/ANIMEX-2.1.0-beta.27.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "153e115b5b330e957740e8c1c98acfa6184a324d5001a018982f192ec3462086",
+    "notes": "2.1.0 Beta27：电影端新增港剧独立分类及筛选项，保留原有分类与分页；港剧接口结果需真机验证。保留两种 GPU 实验平滑及震动优化。"
+  },
+  {
     "version": "2.1.0-beta.26",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.26/ANIMEX-2.1.0-beta.26.nro",
