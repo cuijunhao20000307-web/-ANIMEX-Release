@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.6",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.6/ANIMEX-2.1.1-beta.6.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "38b58ed3409071db2be6d56fd7efe5137396ffc607d905d9d335f4f8c71eebc2",
+    "notes": "2.1.1 Beta6：选集窗随集数缩短，分页按钮移至网格底部；Dock透镜仅预览功能名，松手不跳转，标签稳定显示。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.5",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.5/ANIMEX-2.1.1-beta.5.nro",
