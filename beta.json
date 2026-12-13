@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.19",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.19/ANIMEX-2.1.0-beta.19.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "a766f46bc5eb33e626ada3a3a660c9a2b55c23adab2ed65532d54d1a07bf8f99",
+    "notes": "2.1.0 Beta19：LINKO 监控台标志与透明背景，改善网络识别，原生播放器增加实验性音频同步 HD 震动（监控台 X 开关，libmpv 暂不支持）；真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.18",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.18/ANIMEX-2.1.0-beta.18.nro",
