@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.3",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.3/ANIMEX-2.1.1-beta.3.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "52c18f5688b9eb33e077f5f4104308b059371c987e8bad958f5efbb51c371e6d",
+    "notes": "2.1.1 Beta3：针对从记录和收藏进入剧情详情页后大封面模糊的问题，复用首页详情原图、按来源与作品ID隔离持久缓存，优先高清原图而非列表缩略图。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.2",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.2/ANIMEX-2.1.1-beta.2.nro",
