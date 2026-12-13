@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.12",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.12/ANIMEX-2.1.0-beta.12.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "da7763531a7c08621a8a4697b1e1e53969a5655ac9eb8f61149fdf4e937c94b5",
+    "notes": "2.1.0 Beta12：Trojan TLS 证书诊断、SNI 兼容与节点专用 CA；保持证书校验。"
+  },
+  {
     "version": "2.1.0-beta.11",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.11/ANIMEX-2.1.0-beta.11.nro",
