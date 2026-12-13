@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.5",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.5/ANIMEX-2.1.0-beta.5.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "d9c8480b14bc84a71d5a7b3b5315827366c13da51ac0e693e655c51f61bd76cc",
+    "notes": "2.1.0 Beta5：更新退出、后台关闭及播放器资源释放修复；实机待测。"
+  },
+  {
     "version": "2.1.0-beta.4",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.4/ANIMEX-2.1.0-beta.4.nro",
