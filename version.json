@@ -1,9 +1,9 @@
 {
-  "version": "2.1.4",
+  "version": "2.1.5",
   "channel": "stable",
-  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.4/ANIMEX-2.1.4.nro",
+  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.5/ANIMEX-2.1.5.nro",
   "download_url_cn": "",
   "download_url_backup": "",
-  "sha256": "c17dddbd3dddebd35e81c4e867c153ec9f54ac177afd78bacc67600ac168384b",
-  "notes": "2.1.4 正式版：搜索期间保留输入页，完成后有结果才进入列表。无结果或失败时保留关键词并显示原因。电影端首屏搜索为等价片名重试预留时间。"
+  "sha256": "771f7a85696f70f9125616965216bd474205196f04b363611497bb8059046bc6",
+  "notes": "2.1.5 正式版：搜索等待时恢复主标题下方的流动光条；自定义成人端支持编号前缀筛选及目录翻页，保留完整编号直查。不随包提供成人端配置。"
 }
