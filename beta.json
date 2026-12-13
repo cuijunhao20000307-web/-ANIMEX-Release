@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.4",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.4/ANIMEX-2.1.0-beta.4.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "95a5ad156c1e5ae76fb6ed2f1d2bdf142b1ada8620ddb6fa91060049e8ff9898",
+    "notes": "2.1.0 Beta4：L+R 性能监控台、VPN 网关入口（需外部 HTTP 网关）；实机待测。"
+  },
+  {
     "version": "2.1.0-beta.3",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.3/ANIMEX-2.1.0-beta.3.nro",
