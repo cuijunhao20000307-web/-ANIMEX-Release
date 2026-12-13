@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.21",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.21/ANIMEX-2.1.0-beta.21.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "e248a71edfd3a3b29e670a7f7ff5eb3d5488bcaebffea323bac615928ccc9967",
+    "notes": "2.1.0 Beta21：修复触屏筛选结果分页触发、音量亮度手势全屏压暗，降低音量手势 HUD 更新负载，移除进度条分段点；libmpv 实验性声音能量同步震动，真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.20",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.20/ANIMEX-2.1.0-beta.20.nro",
