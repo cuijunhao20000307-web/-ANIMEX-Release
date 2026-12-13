@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.15",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.15/ANIMEX-2.1.0-beta.15.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "dd2f24ecde1c77cf7a133d245f73015533ffcf1fd4ec66f1087b574d1b458510",
+    "notes": "2.1.0 Beta15：修复 VPN 模式视频检测误走直连，区分代理 CONNECT、HTTP 403 与 TLS 错误；真机验证待完成。"
+  },
+  {
     "version": "2.1.0-beta.14",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.14/ANIMEX-2.1.0-beta.14.nro",
