@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.25",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.25/ANIMEX-2.1.0-beta.25.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "77dbb74e7bf8887cfb063896563c2e8f5558bc74d466eae1058066362c69df9a",
+    "notes": "2.1.0 Beta25：移除真机测试表现不佳的 CPU 混合插帧及运动补帧，恢复原始帧率优先，保留源/滤镜/输出帧率与 HD 震动诊断；后续探索 GPU 补帧。"
+  },
+  {
     "version": "2.1.0-beta.24",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.24/ANIMEX-2.1.0-beta.24.nro",
