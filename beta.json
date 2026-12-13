@@ -5,8 +5,8 @@
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.28/ANIMEX-2.1.0-beta.28.nro",
     "download_url_cn": "",
     "download_url_backup": "",
-    "sha256": "6b2a48db5df2f4b166499a1485eb0ddafb37e0a0df58d55665662e0739e6c945",
-    "notes": "2.1.0 Beta28：彻底移除 CPU 和 GPU 视频补帧、平滑模式及其控制入口，恢复原始帧率；保留港剧分类、HD 震动及输出帧时间与音画偏差诊断。"
+    "sha256": "62a7ace8340089614e21fea782c2eee048b7c65e29f8571c85535b9c95813b0a",
+    "notes": "2.1.0 Beta28：移除 CPU/GPU 视频补帧，恢复原始帧率；HD 震动页新增影院、音乐、全频响应模式及强度条，默认40%，保留港剧分类与性能诊断。libmpv 模式基于 RMS，真机验证待完成。"
   },
   {
     "version": "2.1.0-beta.27",
