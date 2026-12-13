@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.2",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.2/ANIMEX-2.1.1-beta.2.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "2ebf7e23cb4781b1adf653db35e8119e6a7f948db8cd5d237f46acc023826c22",
+    "notes": "2.1.1 Beta2：记录、收藏、搜索与筛选优先使用详情页同源高清原图缓存，不再将普通缩略图视为高清缓存；修复稳定播放器快进后退旋转动画，中央10秒数字保持固定。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.1",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.1/ANIMEX-2.1.1-beta.1.nro",
