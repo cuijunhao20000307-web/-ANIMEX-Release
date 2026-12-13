@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.18",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.18/ANIMEX-2.1.0-beta.18.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "706abcb763f101cf7be22c99340f3a6dbd0bd1efe5e9d54bacacb1b8e5d1802a",
+    "notes": "2.1.0 Beta18：优化 VPN 封面连接并发、超时与清晰度，证书风险确认改为 A/B 按键，保留节点记忆和监控台；真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.17",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.17/ANIMEX-2.1.0-beta.17.nro",
