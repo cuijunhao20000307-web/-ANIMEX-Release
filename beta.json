@@ -5,7 +5,7 @@
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.1/ANIMEX-2.1.1-beta.1.nro",
     "download_url_cn": "",
     "download_url_backup": "",
-    "sha256": "4faaeec2840eb65c3d5354c9aa43cf6e9951121210e3391feeeabfe20118b5c0",
+    "sha256": "93c5d71cefd572d1bdd6003742d932941fcd37293b87dae4312d85ee64ea58c5",
     "notes": "2.1.1 Beta1：提高记录与收藏封面分辨率，避免复用低清内存缓存；修复稳定播放器快进后退旋转动画，中央10秒数字保持固定。真机验证待完成。"
   },
   {
