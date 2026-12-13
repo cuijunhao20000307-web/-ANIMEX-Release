@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.13",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.13/ANIMEX-2.1.0-beta.13.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "e2aa2be495655228333323f723e2aff2452f32ce72e37910d2be58e0b1b6af20",
+    "notes": "2.1.0 Beta13：Trojan 严格校验优先，失败后仅对订阅明确要求跳过校验的节点提供手动确认兼容重试；持续风险提示。"
+  },
+  {
     "version": "2.1.0-beta.12",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.12/ANIMEX-2.1.0-beta.12.nro",
