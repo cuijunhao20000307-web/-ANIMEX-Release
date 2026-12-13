@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1",
+    "channel": "stable",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1/ANIMEX-2.1.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "9ad5d2ee75ec5718bbd68a8ebf84d0c483d8c5e594d8ec815bf9d847cb7a051a",
+    "notes": "2.1.1 正式版：恢复快进与后退箭头旋转，中央10秒数字固定；优化连续定位请求合并与预读，保留双引擎及HD震动。真机效果仍需验证。"
+  },
+  {
     "version": "2.1.0",
     "channel": "stable",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0/ANIMEX-2.1.0.nro",
