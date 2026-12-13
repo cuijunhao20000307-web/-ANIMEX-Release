@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.8",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.8/ANIMEX-2.1.1-beta.8.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "0f93506b9961f965023eea490f4cc7f0c01625a3a246616056347947bbaef059",
+    "notes": "2.1.1 Beta8：选集面板和集数按钮改用播放器同款液态玻璃材质，移除额外磨砂遮罩；保留Beta7尺寸及分页位置。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.7",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.7/ANIMEX-2.1.1-beta.7.nro",
