@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.3",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.3/ANIMEX-2.1.0-beta.3.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "ec229e5ff2dead27c60fa6441ac54556aed0d7d69baa06ed61622b1abba3e37f",
+    "notes": "2.1.0 Beta3：系统音量同步、共享集数缓存、封面调度、UI 局部纹理更新和 libmpv 缓存优化；实机待测。"
+  },
+  {
     "version": "2.1.0-beta.2",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.2/ANIMEX-2.1.0-beta.2.nro",
