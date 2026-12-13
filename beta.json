@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.4",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.4/ANIMEX-2.1.1-beta.4.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "b358d724c36f41723b041c4a56cf6b51886bec70ddf19a3e922f30fee622da9d",
+    "notes": "2.1.1 Beta4：双播放器屏幕±10秒按钮不显示缓冲圈，保留箭头旋转；实体按键及拖动进度条保留缓冲提示。继承Beta3详情封面修复。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.3",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.3/ANIMEX-2.1.1-beta.3.nro",
