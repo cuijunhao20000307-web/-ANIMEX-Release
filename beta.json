@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.7",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.7/ANIMEX-2.1.1-beta.7.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "a0324352441ead102e2a1e6a8a548e6b064f0f021f843824d03cc753b02de3e9",
+    "notes": "2.1.1 Beta7：按参考图重做右上选集面板，378×543，固定底部分页，增强深色玻璃及按钮对比度；保留Dock长按预览不跳转。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.6",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.6/ANIMEX-2.1.1-beta.6.nro",
