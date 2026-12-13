@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.5",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.5/ANIMEX-2.1.1-beta.5.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "92dd021e43fd2181e2a49fc4a02b201e281a41f438995a0dab323e372ad5e97a",
+    "notes": "2.1.1 Beta5：接入左侧Dock液态玻璃透镜，300ms长按、弹簧跟随、速度形变、吸附回弹、内部缩小图标与标签、边缘色散；继承Beta4双播放器修复。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.4",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.4/ANIMEX-2.1.1-beta.4.nro",
