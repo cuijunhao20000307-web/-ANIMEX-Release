@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.20",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.20/ANIMEX-2.1.0-beta.20.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "62d4910312d065610b00e771f916af927f5a60426adae20ac3f4c8a95deeff88",
+    "notes": "2.1.0 Beta20：原生与 libmpv 播放器性能监控台支持触屏拖动，限制于屏幕边界并记忆本次运行位置；保留 LINKO 标志、网络识别及原生音频震动；真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.19",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.19/ANIMEX-2.1.0-beta.19.nro",
