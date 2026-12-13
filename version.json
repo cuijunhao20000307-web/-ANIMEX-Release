@@ -1,9 +1,9 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "channel": "stable",
-  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.2/ANIMEX-2.1.2.nro",
+  "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.3/ANIMEX-2.1.3.nro",
   "download_url_cn": "",
   "download_url_backup": "",
-  "sha256": "b2a7e68e9067890e4591b9f84aa27ab276b4c8c4962f667b184ff8a2252d1cbd",
-  "notes": "2.1.2 正式版：基于 2.1.1 Beta9，优化记录、收藏及搜索封面与剧情详情原图缓存；修复双播放器快进后退动画及缓冲提示；新增 Dock 液态玻璃透镜，长按仅预览；选集窗统一液态玻璃；优化电影端搜索响应、后台调度和取消。真机效果仍需验证。"
+  "sha256": "1c8d1a9c97f4b0cd0ee19fe8ca5e993d9c792c919a33c894a8b3e533147965e4",
+  "notes": "2.1.3 正式版：搜索页新增三排动态海报墙，各端口独立开关并隔离封面；关闭或封面不足时使用 YOMI 磨砂。玻璃亮边稳定，选中的热门和历史标签平滑放大。"
 }
