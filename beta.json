@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.1-beta.9",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.9/ANIMEX-2.1.1-beta.9.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "b956a85186c5bd9e481dca5fcdeeb3b0ca87834527d6788b32d4dd15fa27803d",
+    "notes": "2.1.1 Beta9：修复电影搜索被后台分类任务丢弃、搜索栏打开慢和搜索卡死；搜索优先调度、封面线程暂停、后台排序、超时与取消恢复。继承Beta8液态玻璃。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.8",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.8/ANIMEX-2.1.1-beta.8.nro",
