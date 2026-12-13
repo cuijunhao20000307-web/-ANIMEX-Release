@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.6",
+    "channel": "stable",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.6/ANIMEX-2.1.6.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "e6bcdc308dde2506254c93659ad42f8a1dfeab54c96b536dbbb32fa9acb11c39",
+    "notes": "2.1.6 正式版：只更正应用显示和发行版本号；功能与 2.1.5 相同。"
+  },
+  {
     "version": "2.1.5",
     "channel": "stable",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.5/ANIMEX-2.1.5.nro",
