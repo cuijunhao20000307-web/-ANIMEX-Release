@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.3-beta.1",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.3-beta.1/ANIMEX-2.1.3-beta.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "d58c2db59d042158ead526f00cb807671d2569d54927a9da1152392353f32abb",
+    "notes": "2.1.3 Beta1：搜索页新增三排错向滚动封面墙，适配深浅主题；封面不足时沿用 YOMI 磨砂底图。真机验证待完成。"
+  },
+  {
     "version": "2.1.1-beta.9",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.1-beta.9/ANIMEX-2.1.1-beta.9.nro",
