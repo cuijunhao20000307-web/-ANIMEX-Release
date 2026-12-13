@@ -5,7 +5,7 @@
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.0.9/ANIMEX-2.0.9.nro",
     "download_url_cn": "",
     "download_url_backup": "",
-    "sha256": "b050ce55d0d237a63ed9c5587d2bde2d683d39b1c0cbf2fcab34405daac77fd7",
+    "sha256": "26a98d3f59aa5924d3338d68fd1b4d87f616391733f7097b67e3aede0b94d16a",
     "notes": "2.0.9 正式版：统一播放器玻璃控件、亮底暗化、控件显示时压暗画面，优化选集、音量与亮度玻璃效果，返回键颜色独立，保留多语言界面与双引擎。"
   },
   {
