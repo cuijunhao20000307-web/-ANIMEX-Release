@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.23",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.23/ANIMEX-2.1.0-beta.23.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "e2a011ad85e6ac8711eef11274a2199220d95492bb4396604d5bf93a0d915a16",
+    "notes": "2.1.0 Beta23：优化首页封面缩放和背景更新；改善 libmpv HD 震动数据短暂中断、静音衰减与自动恢复，增加震动输出和音频数据延迟显示；保留三分页监控台，真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.22",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.22/ANIMEX-2.1.0-beta.22.nro",
