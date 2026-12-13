@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.11",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.11/ANIMEX-2.1.0-beta.11.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "cd7458994aea9e05e0f5030ca7b6918c2bdde4989fa0543e3d645876c60a09dc",
+    "notes": "2.1.0 Beta11：实验性 Trojan TCP/TLS 本机代理，节点选择与 HTTPS 连通性验证；VLESS 尚未实现。"
+  },
+  {
     "version": "2.1.0-beta.10",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.10/ANIMEX-2.1.0-beta.10.nro",
