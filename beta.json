@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.31",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.31/ANIMEX-2.1.0-beta.31.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "d20136f6eaa222cabcb7a0058eb69f7c92e706a808aa7736910b66e2c8396a32",
+    "notes": "2.1.0 Beta31：修复 HD 震动页文字基线和模式选中框错位，三档模式居中、强度数字右对齐、滑杆及说明重新布局。保留 Beta30 搜索与封面优化；实际视觉效果需真机验证。"
+  },
+  {
     "version": "2.1.0-beta.30",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.30/ANIMEX-2.1.0-beta.30.nro",
