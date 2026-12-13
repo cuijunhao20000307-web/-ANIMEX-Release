@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.8",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.8/ANIMEX-2.1.0-beta.8.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "f81014739a50f178f37a13f5ef9163aac991723b2df1f16595aa18f415e12a86",
+    "notes": "2.1.0 Beta8：性能监控台中文化、暂无数据提示、播放暂停状态区分；保留前版修复。"
+  },
+  {
     "version": "2.1.0-beta.7",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.7/ANIMEX-2.1.0-beta.7.nro",
