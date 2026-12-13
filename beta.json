@@ -5,7 +5,7 @@
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.30/ANIMEX-2.1.0-beta.30.nro",
     "download_url_cn": "",
     "download_url_backup": "",
-    "sha256": "f0271e36f50f327b879288b2b160053624a16481f81f3fd7853bad18566bcc9f",
+    "sha256": "127e7905bcce12990855cc0ef9076830bd98a1c31517978e9b8553160abb5735",
     "notes": "2.1.0 Beta30：优化封面内存 LRU，电影搜索保留网页接口返回记录并合并标题别名，HD 震动独立页移除视频帧率说明及音画检测行，保留性能页诊断；真机与网页结果仍需验证。"
   },
   {
