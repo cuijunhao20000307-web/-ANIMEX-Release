@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.22",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.22/ANIMEX-2.1.0-beta.22.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "a57af47359ab68623eccb212241c31b2b6715e7e9c5a75ee4944a54857ff7c75",
+    "notes": "2.1.0 Beta22：三分页 LINKO 性能监控台、最近120帧间隔统计与图表、可调震动强度、网络配置分页；60 FPS 平滑及补帧未接入，真机测试待完成。"
+  },
+  {
     "version": "2.1.0-beta.21",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.21/ANIMEX-2.1.0-beta.21.nro",
