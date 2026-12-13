@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.0-beta.10",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.10/ANIMEX-2.1.0-beta.10.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "4e212d017d124f4974cb8075f288ebfbdada422c02c7e02d040ec6213d1da98c",
+    "notes": "2.1.0 Beta10：订阅导入进度及结果可视化、SD 文件读取提示；加密代理核心尚未实现。"
+  },
+  {
     "version": "2.1.0-beta.9",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.0-beta.9/ANIMEX-2.1.0-beta.9.nro",
