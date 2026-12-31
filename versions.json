@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.7",
+    "channel": "stable",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.7/ANIMEX-2.1.7.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "660a576583aa7e02b74e78e3e1d08796fa997c5e8be5ffac84582c4ae1ad61ee",
+    "notes": "2.1.7 正式版：修复动漫详情页加载集数后高清封面突然变糊的问题；同一番剧保留已显示的高清原图，只允许更高分辨率图像替换。其他功能与 2.1.6 相同。"
+  },
+  {
     "version": "2.1.6",
     "channel": "stable",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.6/ANIMEX-2.1.6.nro",
