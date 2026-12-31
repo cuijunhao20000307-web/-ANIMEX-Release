@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.1.7-beta.1",
+    "channel": "beta",
+    "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.7-beta.1/ANIMEX-2.1.7-beta.1.nro",
+    "download_url_cn": "",
+    "download_url_backup": "",
+    "sha256": "3a67c29927e1bce8d124dd18e63f9a5b7a9393a3937de617218a05d9b2d4cf44",
+    "notes": "2.1.7 Beta 1：修复动漫详情页加载集数后高清封面突然变糊的问题；同一番剧保留已显示的高清原图，只允许更高分辨率图像替换，保留磨砂背景、双引擎及2.1.6其他功能。真机验证待完成。"
+  },
+  {
     "version": "2.1.3-beta.2",
     "channel": "beta",
     "download_url": "https://github.com/cuijunhao20000307-web/-ANIMEX-Release/releases/download/2.1.3-beta.2/ANIMEX-2.1.3-beta.2.nro",
